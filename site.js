@@ -151,9 +151,11 @@
     }
   }
 
-  // Free is chosen first, $5, $10 and your own amount stand next to it for those who want to support (Rostislav,
-  // 5 December 2026: the letters say "free for good", and a page opening on "Pay $10" put people off). Above zero the
-  // button opens Gumroad with that amount filled in; at zero it is Download, starts the installer and shows the Store below.
+  // The amount works as on PureRef: $10 is chosen, $5, Free and your own amount are next to it. Above zero the button
+  // opens Gumroad with that amount filled in; at zero it turns into Download, starts the installer and shows the Store below.
+  // Free stands in sight (Rostislav, 26 November 2026): hidden behind a typed zero, people took the app for a paid one.
+  // Free chosen by default was tried on 5 December 2026 and taken back the same evening: with no amount chosen, nobody
+  // would support the app, and Free is right there anyway (Rostislav).
   const payButton = document.getElementById("pay-button");
   const customAmount = document.getElementById("custom-amount");
   const downloads = document.getElementById("downloads");
