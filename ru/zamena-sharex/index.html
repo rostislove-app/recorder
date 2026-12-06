@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <script>try { const t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("rostislove-theme"); if (t === "porcelain") document.documentElement.dataset.theme = "porcelain"; } catch (e) {}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131319">
+  <meta name="description" content="Для тех, кому ShareX нужен в основном ради видео. Клавиши видны в ролике, микрофон с шумоподавлением, запись сразу в буфере обмена. Бесплатно.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rostislove Recorder">
+  <meta property="og:url" content="https://rostislove.app/ru/zamena-sharex/">
+  <meta property="og:title" content="Замена ShareX для записи видео с экрана в Windows">
+  <meta property="og:description" content="Для тех, кому ShareX нужен в основном ради видео. Клавиши видны в ролике, микрофон с шумоподавлением, запись сразу в буфере обмена. Бесплатно.">
+  <meta property="og:image" content="https://rostislove.app/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rostislove.app/ru/zamena-sharex/">
+  <link rel="alternate" hreflang="en" href="https://rostislove.app/sharex-alternative/">
+  <link rel="alternate" hreflang="ru" href="https://rostislove.app/ru/zamena-sharex/">
+  <link rel="alternate" hreflang="x-default" href="https://rostislove.app/sharex-alternative/">
+  <title>Замена ShareX для записи видео с экрана в Windows | Rostislove Recorder</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../../images/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Умеет ли ShareX записывать видео со звуком?","acceptedAnswer":{"@type":"Answer","text":"Да. С версии 22.0, вышедшей в октябре 2026 года, у ShareX своя запись экрана без FFmpeg, со звуком системы, микрофоном и камерой поверх."}},{"@type":"Question","name":"Показывает ли ShareX нажатые клавиши на записи?","acceptedAnswer":{"@type":"Answer","text":"В списке изменений до версии 22.5 есть показ курсора и подсветка мыши, про клавиши ничего нет. Rostislove Recorder показывает клавиши, кнопки мыши и прокрутку табличками в ролике."}},{"@type":"Question","name":"Делает ли Rostislove Recorder скриншоты?","acceptedAnswer":{"@type":"Answer","text":"Нет. Только видео и гифки. Для скриншотов оставьте ShareX или другую программу."}},{"@type":"Question","name":"Можно ли загрузить ролик и получить ссылку?","acceptedAnswer":{"@type":"Answer","text":"Нет. Ролик остаётся файлом на компьютере и после остановки копируется в буфер обмена, в чат он вставляется через Ctrl+V."}},{"@type":"Question","name":"Какие форматы и частоту кадров поддерживает программа?","acceptedAnswer":{"@type":"Answer","text":"MP4, MKV, MOV, WebM и GIF, 10, 15, 30 или 60 кадров в секунду. Аппаратное кодирование работает на NVIDIA, Intel и AMD."}},{"@type":"Question","name":"Сохраняются ли где-то мои нажатия?","acceptedAnswer":{"@type":"Answer","text":"Нет. Они только рисуются в ролике. Программа ничего не записывает и не отправляет, буквы в стандартных полях пароля Windows не показываются."}},{"@type":"Question","name":"Код открыт, как у ShareX?","acceptedAnswer":{"@type":"Answer","text":"Нет, код закрыт. Программа бесплатная, без рекламы, аккаунта и аналитики."}},{"@type":"Question","name":"Почему Windows показывает предупреждение SmartScreen?","acceptedAnswer":{"@type":"Answer","text":"У установщика с rostislove.app нет платной подписи, поэтому Windows показывает синее окно SmartScreen. Нажмите \"Подробнее\" и \"Выполнить в любом случае\". Если не хочется с этим возиться, установите программу из Microsoft Store."}}]}</script>
+</head>
+<body data-page="article">
+  <a class="skip" href="#main" data-text="skip">К содержимому</a>
+  <header class="header wrap">
+    <a class="brand" href="../" aria-label="Rostislove Recorder">
+      <img src="../../images/mark.png" width="44" height="44" alt="">
+      <span class="wordmark small" aria-hidden="true"><span class="name"><span>Rost</span><span class="is">is</span><span>love</span></span><span class="recorder">RECORDER</span></span>
+    </a>
+    <div class="controls">
+    <nav class="languages themes" aria-label="Оформление" data-label="theme">
+      <button type="button" data-theme-choice="dark" data-label="themeDark" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A6 6 0 0 1 6.4 2.5a6 6 0 1 0 7.1 7.1z"/></svg><span data-text="themeDark">Тёмная</span></button>
+      <button type="button" data-theme-choice="porcelain" data-label="themePorcelain" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg><span data-text="themePorcelain">Фарфор</span></button>
+    </nav>
+    <nav class="languages" aria-label="Язык" data-label="language">
+      <button type="button" lang="ru" data-language="ru" aria-pressed="true">RU</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="false">EN</button>
+    </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap article">
+<h1>Замена ShareX для записи видео</h1>
+<p class="lead">Если ShareX вы открываете в основном ради видео, возьмите Rostislove Recorder, бесплатную программу для Windows, которая умеет только записывать экран. Нажатые клавиши и кнопки мыши видны прямо в ролике, микрофон проходит через шумоподавление, а готовая запись сразу копируется в буфер обмена, и Ctrl+V кладёт её в чат. Скриншотов и загрузки на хостинги в программе нет, для них ShareX остаётся лучше.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Скачать</a><p class="platform" data-text="platform">Windows 10 и 11, 107 МБ, версия 2.10. Без аккаунта, рекламы и водяного знака.</p></div>
+<figure><img src="../../images/scene-ru.png" width="930" height="795" alt="Рамка записи с нажатыми клавишами, силуэт в кружке камеры и панель управления"></figure>
+<p>Этой осенью запись видео в ShareX стала заметно лучше. В версии 22.0, вышедшей в октябре 2026 года, появилась своя запись экрана без FFmpeg, со звуком системы, микрофоном и камерой поверх. Добавилась и панель записи с задержкой старта и подсветкой мыши. Ниже сравнение с ShareX 22.5 от 26 ноября 2026 года и Rostislove Recorder 2.10.</p>
+<h2>Кому подойдёт</h2>
+<p>Тем, кто в основном снимает видео и хочет для этого отдельную небольшую программу. Записать экран, голос, при желании своё лицо, показать нажатые клавиши и быстро отправить ролик в чат. Особенно удобно для уроков, где зрителю важно видеть, какое сочетание вы нажали.</p>
+<p>Не подойдёт, если вы пользуетесь ShareX ради скриншотов, распознавания текста, пометок на картинках, длинных скриншотов с прокруткой или загрузки на свой хостинг. Ничего из этого в Rostislove Recorder нет. Версий для Mac и Linux тоже нет, а исходный код закрыт.</p>
+<h2>ShareX и Rostislove Recorder рядом</h2>
+<div class="table"><table>
+<thead><tr><th scope="col"></th><th scope="col">ShareX 22.5</th><th scope="col">Rostislove Recorder 2.10</th></tr></thead>
+<tbody>
+<tr><th scope="row">Для чего</th><td>Скриншоты, загрузка файлов и много инструментов, запись экрана среди способов захвата</td><td>Только видео с экрана и гифки</td></tr>
+<tr><th scope="row">Звук и камера</th><td>Звук системы, микрофон, камера поверх записи</td><td>Микрофон с шумоподавлением и звук компьютера, у каждого своя громкость, камера кружком, квадратом или широким кадром</td></tr>
+<tr><th scope="row">Клавиши в ролике</th><td>Курсор и подсветка мыши, о показе клавиш в списке изменений до 22.5 ничего нет</td><td>Клавиши, кнопки мыши и прокрутка табличками, место, размер и прозрачность настраиваются</td></tr>
+<tr><th scope="row">После остановки</th><td>Действия после захвата, которые вы настраиваете сами, среди них копирование файла в буфер</td><td>Ролик сразу в буфере обмена</td></tr>
+<tr><th scope="row">Обрезка</th><td>Отдельный инструмент обрезки видео и пункт меню Trim video</td><td>Начало и конец обрезаются в карточке после записи</td></tr>
+<tr><th scope="row">Гифка</th><td>Своя запись GIF с версии 22.1</td><td>Одной кнопкой</td></tr>
+<tr><th scope="row">Загрузка в сеть</th><td>Множество сервисов и свои загрузчики</td><td>Нет, файлы остаются на компьютере</td></tr>
+<tr><th scope="row">Исходный код</th><td>Открытый</td><td>Закрытый</td></tr>
+</tbody>
+</table></div>
+<p>Перед записью обе программы дают время подготовиться. В ShareX на панели записи есть задержка старта, в Rostislove Recorder идёт отсчёт. Обе бесплатны и не требуют аккаунта.</p>
+<h2>Где ShareX сильнее</h2>
+<p>ShareX это целый набор инструментов, и большая часть его возможностей к видео не относится.</p>
+<ul>
+<li>Скриншоты. Область, окно, монитор, длинные скриншоты с прокруткой, автозахват, редактор картинок и закрепление снимка поверх окон.</li>
+<li>Инструменты вокруг захвата. Распознавание текста на локальном движке с версии 22.5, чтение QR-кодов, сборка и обрезка гифок, конвертер видео и новый пиксельный редактор.</li>
+<li>Загрузка. ShareX отправляет файлы во множество сервисов и на ваши серверы через свои загрузчики, умеет сократить ссылку и скопировать её.</li>
+<li>Автоматизация. Действия после захвата и после загрузки складываются в цепочки, как вам удобно.</li>
+<li>Частота кадров. ShareX 22 пишет до 120 кадров в секунду, Rostislove Recorder до 60.</li>
+<li>Открытость. Код ShareX открыт, программа есть в Microsoft Store и Steam, а для macOS и Linux выходят предварительные сборки.</li>
+</ul>
+<p>Выбирать необязательно. Скриншоты можно оставить ShareX, а видео писать в Rostislove Recorder.</p>
+<h2>Клавиши и клики в ролике</h2>
+<p>ShareX умеет показывать курсор и подсвечивать мышь. О показе нажатых клавиш в списке изменений до версии 22.5 ничего не сказано.</p>
+<p>Rostislove Recorder выводит каждую клавишу, кнопку мыши и прокрутку табличкой прямо в видео. Включите показ кнопкой с клавиатурой перед записью, отведите таблички туда, где они ничего не закрывают, и подберите размер и прозрачность.</p>
+<p>Нажатия попадают только в ролик. Программа никуда их не записывает и не отправляет. Буквы в стандартных полях пароля Windows она не показывает.</p>
+<h2>Как перейти за минуту</h2>
+<ol>
+<li>Скачайте Rostislove Recorder на <a href="../">rostislove.app</a> или установите из Microsoft Store. У установщика с сайта нет платной подписи, поэтому Windows покажет синее окно SmartScreen. Нажмите "Подробнее", затем "Выполнить в любом случае". Из Microsoft Store программа ставится без этого окна.</li>
+<li>Откройте программу и выберите весь экран, окно или область.</li>
+<li>Включите то, что нужно. Микрофон Ctrl+Alt+M, звук компьютера Ctrl+Alt+N, камера Ctrl+Alt+K, таблички клавиш включаются кнопкой с клавиатурой.</li>
+<li>Нажмите Ctrl+Alt+R и дождитесь отсчёта. Если нужна передышка, ставьте паузу, на ней можно поправить рамку и кружок камеры.</li>
+<li>Остановите запись, перейдите в чат и нажмите Ctrl+V. Обрезать ролик или сделать из него гифку можно в карточке после записи.</li>
+</ol>
+<p>ShareX можно не удалять, он пригодится для всего остального.</p>
+<h2>Вопросы</h2>
+<h3>Умеет ли ShareX записывать видео со звуком?</h3>
+<p>Да. С версии 22.0, вышедшей в октябре 2026 года, у ShareX своя запись экрана без FFmpeg, со звуком системы, микрофоном и камерой поверх.</p>
+<h3>Показывает ли ShareX нажатые клавиши на записи?</h3>
+<p>В списке изменений до версии 22.5 есть показ курсора и подсветка мыши, про клавиши ничего нет. Rostislove Recorder показывает клавиши, кнопки мыши и прокрутку табличками в ролике.</p>
+<h3>Делает ли Rostislove Recorder скриншоты?</h3>
+<p>Нет. Только видео и гифки. Для скриншотов оставьте ShareX или другую программу.</p>
+<h3>Можно ли загрузить ролик и получить ссылку?</h3>
+<p>Нет. Ролик остаётся файлом на компьютере и после остановки копируется в буфер обмена, в чат он вставляется через Ctrl+V.</p>
+<h3>Какие форматы и частоту кадров поддерживает программа?</h3>
+<p>MP4, MKV, MOV, WebM и GIF, 10, 15, 30 или 60 кадров в секунду. Аппаратное кодирование работает на NVIDIA, Intel и AMD.</p>
+<h3>Сохраняются ли где-то мои нажатия?</h3>
+<p>Нет. Они только рисуются в ролике. Программа ничего не записывает и не отправляет, буквы в стандартных полях пароля Windows не показываются.</p>
+<h3>Код открыт, как у ShareX?</h3>
+<p>Нет, код закрыт. Программа бесплатная, без рекламы, аккаунта и аналитики.</p>
+<h3>Почему Windows показывает предупреждение SmartScreen?</h3>
+<p>У установщика с <a href="../">rostislove.app</a> нет платной подписи, поэтому Windows показывает синее окно SmartScreen. Нажмите "Подробнее" и "Выполнить в любом случае". Если не хочется с этим возиться, установите программу из Microsoft Store.</p>
+<h2>Кто сделал</h2>
+<p>Меня зовут Ростислав, я 3D-художник и AI-продюсер, работал над Atomic Heart и S.T.A.L.K.E.R. 2. Программу сделал для себя, потому что каждый день записываю экран для команды. Теперь ею может бесплатно пользоваться кто угодно.</p>
+<p>Скачать можно на <a href="../">rostislove.app</a>, программа есть и в Microsoft Store.</p>
+<p>Пусть по вашим урокам сразу будет видно, что нажимать. Снимайте с любовью.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Скачать</a><p class="platform" data-text="platform">Windows 10 и 11, 107 МБ, версия 2.10. Без аккаунта, рекламы и водяного знака.</p></div>
+    <nav class="related" aria-label="Смотрите также">
+      <h2>Смотрите также</h2>
+      <ul>
+        <li><a href="../../ru/pokaz-klavish/">Запись экрана с показом нажатых клавиш и кликов</a></li>
+        <li><a href="../../ru/zapis-ekrana-bez-vodyanogo-znaka/">Бесплатная запись экрана без водяного знака для Windows</a></li>
+        <li><a href="../../ru/zamena-captura/">Чем заменить Captura, запись экрана с показом клавиш</a></li>
+        <li><a href="../../ru/zamena-obs/">Простая альтернатива OBS для коротких записей экрана</a></li>
+        <li><a href="../../ru/zamena-loom/">Бесплатная замена Loom для Windows без аккаунта</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-top"><a href="../../privacy.html?lang=ru" data-text="privacy">Политика конфиденциальности</a><span class="copyright">© 2026 Rostislav Beklemyshev</span></div>
+    <p class="license"><span data-text="ffmpeg">Внутри работает FFmpeg по </span><a href="https://ffmpeg.org/legal.html" data-text="license">лицензии GPL v3</a>.</p>
+  </footer>
+</body>
+</html>

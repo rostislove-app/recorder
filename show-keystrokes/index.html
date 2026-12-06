@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>try { const t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("rostislove-theme"); if (t === "porcelain") document.documentElement.dataset.theme = "porcelain"; } catch (e) {}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131319">
+  <meta name="description" content="Record your screen on Windows 10 or 11 with keys, mouse clicks and scroll shown in the video. Free, no watermark, keystrokes never stored or sent.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rostislove Recorder">
+  <meta property="og:url" content="https://rostislove.app/show-keystrokes/">
+  <meta property="og:title" content="Show keystrokes and clicks in a screen recording on Windows">
+  <meta property="og:description" content="Record your screen on Windows 10 or 11 with keys, mouse clicks and scroll shown in the video. Free, no watermark, keystrokes never stored or sent.">
+  <meta property="og:image" content="https://rostislove.app/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rostislove.app/show-keystrokes/">
+  <link rel="alternate" hreflang="en" href="https://rostislove.app/show-keystrokes/">
+  <link rel="alternate" hreflang="ru" href="https://rostislove.app/ru/pokaz-klavish/">
+  <link rel="alternate" hreflang="x-default" href="https://rostislove.app/show-keystrokes/">
+  <title>Show keystrokes and clicks in a screen recording on Windows | Rostislove Recorder</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can Windows show keystrokes in a recording without extra software?","acceptedAnswer":{"@type":"Answer","text":"No. Snipping Tool and Xbox Game Bar record the screen but don't show keys or clicks. You need a recorder that draws them in, or an overlay running next to your recorder."}},{"@type":"Question","name":"Is a keystroke overlay a keylogger?","acceptedAnswer":{"@type":"Answer","text":"It reads the keyboard so it can draw the keys, which is why people ask. In Rostislove Recorder keystrokes only appear in the video you're recording. They aren't saved or sent, and the program has no analytics."}},{"@type":"Question","name":"Will my passwords show up in the video?","acceptedAnswer":{"@type":"Answer","text":"Not from standard Windows password fields. Browsers use their own password fields, so pause the recording before typing a password there. Keys pressed during a pause stay out of the video."}},{"@type":"Question","name":"Do Ctrl, Shift, Alt and Win show up?","acceptedAnswer":{"@type":"Answer","text":"Yes, on their own and as part of combinations like Ctrl+Shift+Esc."}},{"@type":"Question","name":"Can I move the key labels or make them smaller?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose where they appear, line them up in a row or a column, and set the size and transparency."}},{"@type":"Question","name":"Can I make a GIF with the keys in it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Press the GIF button in the card after recording. The labels are part of the video, so they're in the GIF too."}},{"@type":"Question","name":"Can it show gamepad buttons?","acceptedAnswer":{"@type":"Answer","text":"No. If you need gamepad input on screen, use OBS with input-overlay."}},{"@type":"Question","name":"Is it really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No watermark, no account, no ads and no time limit."}}]}</script>
+</head>
+<body data-page="article">
+  <a class="skip" href="#main" data-text="skip">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="../" aria-label="Rostislove Recorder">
+      <img src="../images/mark.png" width="44" height="44" alt="">
+      <span class="wordmark small" aria-hidden="true"><span class="name"><span>Rost</span><span class="is">is</span><span>love</span></span><span class="recorder">RECORDER</span></span>
+    </a>
+    <div class="controls">
+    <nav class="languages themes" aria-label="Theme" data-label="theme">
+      <button type="button" data-theme-choice="dark" data-label="themeDark" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A6 6 0 0 1 6.4 2.5a6 6 0 1 0 7.1 7.1z"/></svg><span data-text="themeDark">Dark</span></button>
+      <button type="button" data-theme-choice="porcelain" data-label="themePorcelain" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg><span data-text="themePorcelain">Porcelain</span></button>
+    </nav>
+    <nav class="languages" aria-label="Language" data-label="language">
+      <button type="button" lang="ru" data-language="ru" aria-pressed="false">RU</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="true">EN</button>
+    </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap article">
+<h1>How to show keystrokes and mouse clicks in a screen recording on Windows</h1>
+<p class="lead">Snipping Tool and Xbox Game Bar can record your screen, but neither shows the keys you press. To get keys and clicks into the video on Windows 10 or 11, use a recorder that draws them in while you record, such as the free Rostislove Recorder, or add the input-overlay plugin to OBS Studio. Overlay apps like Carnac and Keyviz also work if you run them next to a recorder.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Download</a><p class="platform" data-text="platform">Windows 10 and 11, 107 MB, version 2.10. No account, no ads, no watermark.</p></div>
+<figure><img src="../images/scene-en.png" width="930" height="795" alt="Recording frame with pressed keys, camera silhouette and controls"></figure>
+<p>Anyone who has watched a tutorial knows the moment. A menu pops open and you have no idea which shortcut did it. Showing keystrokes fixes that. Here's how to do it in Rostislove Recorder, followed by an honest look at the other options.</p>
+<h2>Record your screen with keys and clicks</h2>
+<ol>
+<li>Download Rostislove Recorder from <a href="../">rostislove.app</a> or install it from Microsoft Store. It needs 64-bit Windows 10 or 11. The installer from the site doesn't have a paid code signature, so Windows shows a blue SmartScreen window. Click "More info", then "Run anyway". The Store version installs without that window.</li>
+<li>Press Ctrl+Alt+R and select an area, or pick the whole screen or a single window.</li>
+<li>Turn on key display with the keyboard button on the panel. It stays off until you do, so your keys never end up in a video by accident.</li>
+<li>Put the labels where you want them, in a row or a column, and set their size and transparency so they don't cover your work.</li>
+<li>Start with the button on the panel or press Ctrl+Alt+R again. A short countdown runs, then recording begins.</li>
+<li>Work as usual. Keys, mouse buttons and scrolling show up as small labels right in the video. Shift, Ctrl, Alt and Win are shown too, alone or in combinations like Ctrl+Shift+T.</li>
+<li>Press Ctrl+Alt+R to stop. The video goes straight to your clipboard, so Ctrl+V drops it into a chat.</li>
+<li>Trim the start and end in the card that opens after recording. One button turns the clip into a GIF.</li>
+</ol>
+<p>The labels are part of the video itself, so there's nothing to add later in an editor. Save as MP4, MKV, MOV, WebM or GIF.</p>
+<p>If you narrate, turn on the microphone. It has noise reduction, and computer sound records alongside it with its own volume. Your webcam can sit on top as a circle, a square or a wide frame, and you can drag and resize it. Need a break? Pause. While paused you can move the recording frame or the camera, and keys you press during the pause stay out of the video.</p>
+<h2>What happens to your keystrokes</h2>
+<p>A keystroke display has to read the keyboard, so it's fair to ask whether it's a keylogger. In Rostislove Recorder the keys go into the video you're recording and nowhere else. Nothing is written to a file and nothing is sent anywhere.</p>
+<p>Letters typed into standard Windows password fields don't show. Browsers draw their own password fields, so press pause before you type a password in a browser. Keys pressed while paused don't make it into the video.</p>
+<p>The program has no analytics. The copy from the website asks <a href="../">rostislove.app</a> for the latest version number twice a day. The Microsoft Store copy doesn't even do that.</p>
+<h2>Other ways to show keystrokes on Windows</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Tool</th><th scope="col">Shows in the video</th><th scope="col">Records video</th><th scope="col">Cost</th></tr></thead>
+<tbody>
+<tr><th scope="row">Rostislove Recorder</th><td>Keys, mouse buttons, scroll</td><td>Yes</td><td>Free, closed source</td></tr>
+<tr><th scope="row">Snipping Tool</th><td>No keys or clicks</td><td>Yes, on Windows 11</td><td>Built into Windows</td></tr>
+<tr><th scope="row">Xbox Game Bar</th><td>No keys or clicks</td><td>Yes, one game or app</td><td>Built into Windows</td></tr>
+<tr><th scope="row">OBS Studio with input-overlay</th><td>Keyboard, mouse, gamepad</td><td>Yes</td><td>Free, open source</td></tr>
+<tr><th scope="row">Carnac</th><td>Keys</td><td>No, overlay only</td><td>Free, open source</td></tr>
+<tr><th scope="row">Keyviz</th><td>Keys, clicks, scroll</td><td>No, overlay only</td><td>Free, open source, Pro for $9</td></tr>
+<tr><th scope="row">ShareX</th><td>Not among its tools</td><td>Yes</td><td>Free, open source</td></tr>
+<tr><th scope="row">Captura</th><td>Keys and clicks</td><td>Yes</td><td>Free, no longer maintained</td></tr>
+</tbody>
+</table></div>
+<p>Snipping Tool and Game Bar are already on your PC, and that's their real advantage. Snipping Tool on Windows 11 records any part of the screen with Win+Shift+R and can include your mic and PC sound. Game Bar starts with Win+Alt+R and records one game or app at a time. It won't open over the desktop or File Explorer. Neither one shows keys or clicks.</p>
+<p>OBS Studio with the input-overlay plugin is the strongest free option if you already use OBS. OBS is free, open source and runs on Windows, macOS and Linux. Input-overlay by univrsal adds keyboard, mouse and gamepad input as a source and comes with presets. Version 5.1.3 came out on October 29, 2026 for 64-bit Windows and Linux, and recent versions need OBS 33 or newer. For live streams, gamepad input or scenes with many layers, OBS is the better tool. The price is setup. You install OBS, then the plugin, then add and place the source before your first take.</p>
+<p>Carnac is a small free utility that puts your keys on screen. It doesn't record, so you run it alongside any recorder. It can show only shortcuts and filter keys by app, which helps when your demo involves a lot of plain typing. It's also old. The last release, 2.3.13, came out on June 20, 2020, and it needs .NET Framework 4.5.2.</p>
+<p>Keyviz is free, open source and actively developed. Version 2.1.2 came out on November 24, 2026, with installers for Windows and macOS. It shows keys plus mouse clicks and scroll, and a $9 Pro version adds extra key styles and animations. It only draws on screen, so you still need a recorder. If the look of the key labels matters most to you, Keyviz has more styles to choose from.</p>
+<p>ShareX is a free, open-source screenshot tool that also records video and GIFs and uploads the results to many services. Showing keys isn't among its tools, so you'd pair it with Carnac or Keyviz. For screenshots and uploading, ShareX does a lot more.</p>
+<p>Captura used to be the classic answer here, a free recorder that put keys and clicks in the video. Its last stable version, 8.0.0, came out on November 10, 2018, and the author says the project is no longer maintained. Our Captura alternative page has the details.</p>
+<p>One more honest point. OBS, input-overlay, Carnac, Keyviz, ShareX and Captura are open source. Rostislove Recorder isn't. If you want to read the code of anything that sees your keystrokes, choose one of them.</p>
+<h2>What Rostislove Recorder can't do yet</h2>
+<p>It doesn't stream live and has no multi-track editor. It doesn't show gamepad buttons. There's no cloud and no share links for a team, and there's no version for Mac or Linux. For gamepads and streaming, OBS with input-overlay is the better pick. On a Mac, Keyviz runs next to a recorder.</p>
+<h2>Questions</h2>
+<h3>Can Windows show keystrokes in a recording without extra software?</h3>
+<p>No. Snipping Tool and Xbox Game Bar record the screen but don't show keys or clicks. You need a recorder that draws them in, or an overlay running next to your recorder.</p>
+<h3>Is a keystroke overlay a keylogger?</h3>
+<p>It reads the keyboard so it can draw the keys, which is why people ask. In Rostislove Recorder keystrokes only appear in the video you're recording. They aren't saved or sent, and the program has no analytics.</p>
+<h3>Will my passwords show up in the video?</h3>
+<p>Not from standard Windows password fields. Browsers use their own password fields, so pause the recording before typing a password there. Keys pressed during a pause stay out of the video.</p>
+<h3>Do Ctrl, Shift, Alt and Win show up?</h3>
+<p>Yes, on their own and as part of combinations like Ctrl+Shift+Esc.</p>
+<h3>Can I move the key labels or make them smaller?</h3>
+<p>Yes. Choose where they appear, line them up in a row or a column, and set the size and transparency.</p>
+<h3>Can I make a GIF with the keys in it?</h3>
+<p>Yes. Press the GIF button in the card after recording. The labels are part of the video, so they're in the GIF too.</p>
+<h3>Can it show gamepad buttons?</h3>
+<p>No. If you need gamepad input on screen, use OBS with input-overlay.</p>
+<h3>Is it really free?</h3>
+<p>Yes. No watermark, no account, no ads and no time limit.</p>
+<h2>Who made it</h2>
+<p>Rostislav is a 3D artist and AI producer who worked on Atomic Heart and S.T.A.L.K.E.R. 2. He made Rostislove Recorder for himself and records his screen for his team every day. Version 2.10 is free at <a href="../">rostislove.app</a> and also in Microsoft Store.</p>
+<p>We hope your next tutorial is easy to follow and nobody has to ask which key you pressed.</p>
+<p class="slogan">Record with love</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Download</a><p class="platform" data-text="platform">Windows 10 and 11, 107 MB, version 2.10. No account, no ads, no watermark.</p></div>
+    <nav class="related" aria-label="See also">
+      <h2>See also</h2>
+      <ul>
+        <li><a href="../free-screen-recorder-no-watermark/">Free screen recorder for Windows 11 with no watermark</a></li>
+        <li><a href="../captura-alternative/">Captura alternative for Windows with keystrokes and clicks</a></li>
+        <li><a href="../obs-alternative/">Simple OBS alternative for short screen recordings</a></li>
+        <li><a href="../loom-alternative/">Free Loom alternative for Windows, no account needed</a></li>
+        <li><a href="../sharex-alternative/">ShareX alternative for screen recording on Windows</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-top"><a href="../privacy.html?lang=en" data-text="privacy">Privacy policy</a><span class="copyright">© 2026 Rostislav Beklemyshev</span></div>
+    <p class="license"><span data-text="ffmpeg">Powered by FFmpeg under the </span><a href="https://ffmpeg.org/legal.html" data-text="license">GPL v3 license</a>.</p>
+  </footer>
+</body>
+</html>

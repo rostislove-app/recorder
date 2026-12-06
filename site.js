@@ -14,21 +14,33 @@
       skip: "К содержимому",
       language: "Язык",
       slogan: "Снимайте с любовью",
-      intro: "Бесплатная запись экрана для Windows. С камерой, звуком и нажатыми клавишами прямо в ролике.",
+      intro: "Бесплатная программа для Windows. Сочетания клавиш и клики появляются прямо в ролике, рядом ваше лицо в кружке камеры. После остановки ролик уже в буфере, Ctrl+V, и он в чате.",
+      headline: "Запись экрана, где видно, что вы нажимаете",
+      pageTitle: "Запись экрана с показом клавиш для Windows, бесплатно",
       store: "Скачать в Microsoft Store",
-      platform: "Для Windows 10 и 11",
-      features: "Возможности записи",
-      newBadge: "Новое",
-      keysTitle: "Клавиши и клики прямо в ролике",
-      keysBody: "Зритель видит каждое сочетание клавиш, клик и прокрутку, удобно для уроков и презентаций. Включается кнопкой с клавиатурой, место, размер и прозрачность настраиваются. Нажатия никуда не отправляются и не сохраняются.",
-      areaTitle: "Весь экран или любая область",
-      areaBody: "Выделите нужную часть экрана или пишите весь монитор целиком.",
-      soundTitle: "Камера, микрофон и звук сразу",
-      soundBody: "Вместе с экраном пишите себя с камеры, голос с микрофона и звук компьютера.",
-      pauseTitle: "Пауза, чтобы поправить кадр",
-      pauseBody: "Передвиньте или растяните рамку и кружок камеры, потом продолжайте запись.",
-      formatsTitle: "От MP4 до GIF",
-      formatsBody: "Сохраняйте в MP4, MKV, MOV, WebM или GIF, как вам удобнее.",
+      platform: "Windows 10 и 11, 107 МБ, версия {version}. Без аккаунта, рекламы и водяного знака.",
+      features: "Что умеет программа",
+      keysTitle: "Видно, что вы нажали",
+      keysBody: "Сочетания клавиш и клики мыши появляются табличками прямо в ролике, и зрителю не нужно переспрашивать.",
+      clipTitle: "Стоп, Ctrl+V, и ролик в чате",
+      clipBody: "После остановки ролик уже в буфере. Гифка для задачи, README или Discord делается одной кнопкой.",
+      camTitle: "Лицо в кружке поверх экрана",
+      camBody: "Как кружок в Telegram, только поверх записи. Голос с шумоподавлением и звук компьютера в том же ролике.",
+      faqTitle: "Вопросы",
+      q1: "Это бесплатно?",
+      a1: "Да. Всё, что есть в программе, бесплатно, без водяного знака, аккаунта и лимита времени. Сумма на странице загрузки это добровольная поддержка, за неё ничего не открывается.",
+      q2: "Почему Windows показывает синее окно?",
+      a2: 'Его видит каждая новая программа без платной подписи. Нажмите "Подробнее", затем "Выполнить в любом случае". Не хотите этого окна, ставьте из Microsoft Store. Там программу проверил Microsoft, и она обновляется сама.',
+      q3: "Зачем, если есть OBS?",
+      a3: "Для эфиров и длинных уроков со сценами OBS сильнее. Здесь задача короче. Ctrl+Alt+R, обвели область, рассказали, стоп, Ctrl+V. Клавиши без плагина, камера без сцены.",
+      q4: "Что программа делает с нажатыми клавишами?",
+      a4: "Видит нажатия, только пока показ включён кнопкой и на экране рамка записи. Никуда их не записывает и не отправляет. Буквы в стандартных полях пароля Windows не показывает. Перед вводом пароля в браузере нажмите паузу, на паузе ничего не рисуется.",
+      q5: "Куда сохраняются записи и уходит ли что-то в сеть?",
+      a5: "Записи остаются на вашем компьютере, в папке, которую вы выбрали. Аккаунтов, рекламы и аналитики нет. Копия с сайта через минуту после запуска и потом дважды в день спрашивает у сайта номер новой версии, копия из Store не делает и этого.",
+      blueWindow: 'Установщик пока без платной подписи, поэтому Windows может показать синее окно. Нажмите "Подробнее", затем "Выполнить в любом случае". Если не хотите этого окна, ',
+      blueWindowStore: "ставьте из Microsoft Store",
+      authorTitle: "Кто делает",
+      authorBody: "Делаю программу сам. Я Ростислав, 3D-художник и AI-продюсер, среди моих проектов Atomic Heart и S.T.A.L.K.E.R. 2. Каждый день записываю экран для команды и сделал инструмент, которым самому хочется пользоваться. Пишите на ",
       downloadTitle: "Скачайте Rostislove Recorder",
       downloadBody: "Бесплатно, для Windows 10 и 11.",
       download: "Скачать",
@@ -52,27 +64,39 @@
       license: "лицензии GPL v3",
       back: "На главную",
       scene: "Рамка записи с нажатыми клавишами, силуэт в кружке камеры и панель управления",
-      description: "Записывайте экран, камеру, звук и нажатые клавиши с Rostislove Recorder. Бесплатно для Windows 10 и 11."
+      description: "Бесплатная запись экрана для Windows 10 и 11. Нажатые клавиши и клики видны прямо в ролике, камера кружком, ролик сразу в буфере. Без водяного знака."
     },
     en: {
       skip: "Skip to content",
       language: "Language",
       slogan: "Record with love",
-      intro: "Free screen recorder for Windows. With your camera, sound and the keys you press right in the clip.",
+      intro: "Free for Windows. Shortcuts and clicks appear right in the video, next to your face in the camera circle. When you stop, the clip is already on your clipboard, so Ctrl+V puts it in the chat.",
+      headline: "The screen recorder that shows what you press",
+      pageTitle: "Free Windows screen recorder that shows your keystrokes",
       store: "Get it from Microsoft Store",
-      platform: "For Windows 10 and 11",
-      features: "What you can record",
-      newBadge: "New",
-      keysTitle: "Keys and clicks right in the clip",
-      keysBody: "Viewers see every shortcut, click and scroll, handy for tutorials and presentations. Turn it on with the keyboard button and choose where the labels appear, their size and transparency. The keys are never stored or sent anywhere.",
-      areaTitle: "The whole screen or any area",
-      areaBody: "Pick the part of the screen you need or record the whole monitor.",
-      soundTitle: "Camera, microphone and sound at once",
-      soundBody: "Record yourself from the camera, your voice and the computer sound along with the screen.",
-      pauseTitle: "Pause to adjust the frame",
-      pauseBody: "Move or resize the frame and the camera circle, then keep recording.",
-      formatsTitle: "From MP4 to GIF",
-      formatsBody: "Save as MP4, MKV, MOV, WebM or GIF, whichever suits you.",
+      platform: "Windows 10 and 11, 107 MB, version {version}. No account, no ads, no watermark.",
+      features: "What it does",
+      keysTitle: "Keys you can see",
+      keysBody: "Shortcuts and mouse clicks appear as labels right in the video, so nobody has to ask what you pressed.",
+      clipTitle: "Stop, Ctrl+V, and it's in the chat",
+      clipBody: "When you stop, the clip is already on your clipboard. A GIF for a ticket, a README or Discord takes one button.",
+      camTitle: "Your face in a circle on top",
+      camBody: "Your camera sits over the recording, and your voice with noise reduction and the computer sound go into the same clip.",
+      faqTitle: "Questions",
+      q1: "Is it really free?",
+      a1: "Yes. Everything in the app is free, with no watermark, no account and no time limit. The amount on the download page is optional support, and it doesn't unlock anything.",
+      q2: "Why does Windows show a blue window?",
+      a2: 'Windows shows it for every new app without a paid signature. Click "More info", then "Run anyway". If you\'d rather not see it, install from the Microsoft Store, where Microsoft has checked the app and it updates itself.',
+      q3: "Why not just use OBS?",
+      a3: "OBS is better for streams and long tutorials with scenes. This is for shorter jobs. Ctrl+Alt+R, drag a box, talk, stop, Ctrl+V. Keys without a plugin, camera without a scene.",
+      q4: "What does it do with the keys I press?",
+      a4: "It sees them only while the keys button is on and a recording frame is on screen. It never saves or sends them. It doesn't show letters typed into standard Windows password fields. Before typing a password in a browser, press pause, nothing is drawn while paused.",
+      q5: "Where do recordings go, and does anything go online?",
+      a5: "Recordings stay on your computer, in the folder you choose. There are no accounts, ads or analytics. The copy from this site checks for a new version a minute after it starts and then twice a day. The Store copy doesn't do even that.",
+      blueWindow: 'The installer doesn\'t have a paid signature yet, so Windows may show a blue window. Click "More info", then "Run anyway". If you\'d rather not see it, ',
+      blueWindowStore: "install from the Microsoft Store",
+      authorTitle: "Who makes it",
+      authorBody: "I make this app myself. I'm Rostislav, a 3D artist and AI producer, my projects include Atomic Heart and S.T.A.L.K.E.R. 2. I record my screen for my team every day, and I built the tool I wanted to use. Write to me at ",
       downloadTitle: "Download Rostislove Recorder",
       downloadBody: "Free, for Windows 10 and 11.",
       download: "Download",
@@ -96,16 +120,38 @@
       license: "GPL v3 license",
       back: "Back to home",
       scene: "Recording frame with pressed keys, camera silhouette and controls",
-      description: "Record your screen, camera, sound and the keys you press with Rostislove Recorder. Free for Windows 10 and 11."
+      description: "Free screen recorder for Windows 10 and 11. Keys and clicks show right in the video, camera in a circle, clip copied on stop. No watermark, no account."
     }
   };
 
   const storageKey = "rostislove-language";
   const isPrivacy = document.body.dataset.page === "privacy";
+  // The main page has an address for each language since 6 December 2026: / in English, /ru/ in Russian, so search
+  // engines index both. "home" says which one this is; the privacy page has none and switches its text in place.
+  // The root still follows the visitor's language in place, as before. The pages for search queries (body
+  // data-page="article") are written in one language each, and RU and EN lead to the twin page named in hreflang.
+  // Paths go from the folder of site.js, which is the root of the site on every page.
+  const home = document.documentElement.dataset.home;
+  const isArticle = document.body.dataset.page === "article";
+  const own = home || (isArticle ? document.documentElement.lang : null);
+  const fixedLanguage = own === "ru" || isArticle ? own : null;
+  const root = new URL("./", document.currentScript?.src || location.href);
+  const local = address => new URL(new URL(address).pathname.replace(/^\//, "") + (location.protocol === "file:" ? "index.html" : ""), root).href;
+  const pageOf = lang => local(lang === "ru" ? "https://rostislove.app/ru/" : "https://rostislove.app/");
+  const homeLinks = [...document.querySelectorAll('a[href="index.html"], a[href="./"], a[href="../"]')];
+  const privacyLinks = [...document.querySelectorAll('a[href*="privacy.html"]')];
   let language;
   let configuration = {};
+  // The version in the line under the download button comes from version.json, the file the app checks for updates,
+  // so the page never names an old one; 2.10 until it has loaded.
+  let siteVersion = "2.10";
+  fetch(new URL("version.json", root), { cache: "no-store" }).then(r => r.json()).then(j => {
+    const parts = String(j.version || "").split(".");
+    if (parts.length >= 2) { siteVersion = parts[2] && parts[2] !== "0" ? parts.slice(0, 3).join(".") : parts.slice(0, 2).join("."); if (language) setLanguage(language); }
+  }).catch(() => {});
 
   function preferredLanguage() {
+    if (fixedLanguage) return fixedLanguage;
     let stored;
     try { stored = localStorage.getItem(storageKey); } catch {}
     const requested = params.get("lang");
@@ -119,17 +165,16 @@
     const text = copy[language];
     document.documentElement.lang = language;
     document.querySelectorAll("[data-text]").forEach(node => {
-      if (text[node.dataset.text] !== undefined) node.textContent = text[node.dataset.text];
+      if (text[node.dataset.text] !== undefined) node.textContent = text[node.dataset.text].replace("{version}", siteVersion);
     });
     document.querySelectorAll("[data-label]").forEach(node => node.setAttribute("aria-label", text[node.dataset.label]));
     document.querySelectorAll("[data-language]").forEach(button => button.setAttribute("aria-pressed", String(button.dataset.language === language)));
     document.querySelectorAll("[data-policy]").forEach(article => { article.hidden = article.dataset.policy !== language; });
-    document.querySelectorAll('a[href^="privacy.html"], a[href^="index.html"]').forEach(link => {
-      link.href = `${link.getAttribute("href").split("?")[0]}?lang=${language}`;
-    });
+    homeLinks.forEach(link => { link.href = language === "ru" ? pageOf("ru") : `${pageOf("en")}?lang=en`; });
+    privacyLinks.forEach(link => { link.href = new URL(`privacy.html?lang=${language}`, root).href; });
     const scene = document.getElementById("scene");
     if (scene) {
-      scene.src = `images/scene-${language === "ru" ? "ru" : "en"}.png`;
+      scene.src = new URL(`images/scene-${language === "ru" ? "ru" : "en"}.png`, root).href;
       scene.alt = text.scene;
     }
     document.querySelectorAll("[data-store]").forEach(img => {
@@ -138,9 +183,11 @@
       img.src = `https://get.microsoft.com/images/${language === "ru" ? "ru" : "en-us"}%20${document.documentElement.dataset.theme === "porcelain" ? "light" : "dark"}.svg`;
     });
     updatePay();
-    document.title = isPrivacy ? `${text.privacy} | Rostislove Recorder` : `Rostislove Recorder | ${text.slogan}`;
-    const description = document.querySelector('meta[name="description"]');
-    if (description) description.content = isPrivacy ? `${text.privacy}. Rostislove Recorder.` : text.description;
+    if (!isArticle) {
+      document.title = isPrivacy ? `${text.privacy} | Rostislove Recorder` : `${text.pageTitle} | Rostislove Recorder`;
+      const description = document.querySelector('meta[name="description"]');
+      if (description) description.content = isPrivacy ? `${text.privacy}. Rostislove Recorder.` : text.description;
+    }
     if (remember) {
       try { localStorage.setItem(storageKey, language); } catch {}
       try {
@@ -252,11 +299,13 @@
       link.href = key === "CONTACT_EMAIL" ? `mailto:${value}` : value;
       if (key === "CONTACT_EMAIL") link.textContent = value;
     });
-    if (configuration.SITE_URL) {
-      let canonical = document.querySelector('link[rel="canonical"]');
-      if (!canonical) { canonical = document.createElement("link"); canonical.rel = "canonical"; document.head.append(canonical); }
+    // The main pages carry their canonical address in the HTML, the privacy page gets it here.
+    if (configuration.SITE_URL && !document.querySelector('link[rel="canonical"]')) {
+      const canonical = document.createElement("link");
+      canonical.rel = "canonical";
       const base = configuration.SITE_URL.replace(/index\.html$/, "").replace(/\/?$/, "/");
       canonical.href = isPrivacy ? new URL("privacy.html", base).href : base;
+      document.head.append(canonical);
     }
     // Without a Gumroad link the amounts step aside: the download is free and shown at once.
     const free = !configuration.GUMROAD_URL;
@@ -274,7 +323,19 @@
     img.addEventListener("load", () => img.closest(".store").classList.add("loaded"));
     img.addEventListener("error", () => img.closest(".store").classList.remove("loaded"));
   });
-  document.querySelectorAll("[data-language]").forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.language, true)));
+  // On a page with its own language the other language is the other address from hreflang: RU on / opens /ru/,
+  // EN on a Russian search page opens its English twin.
+  document.querySelectorAll("[data-language]").forEach(button => button.addEventListener("click", () => {
+    const next = button.dataset.language === "ru" ? "ru" : "en";
+    const twin = own && next !== own && document.querySelector(`link[rel="alternate"][hreflang="${next}"]`);
+    if (twin) {
+      try { localStorage.setItem(storageKey, next); } catch {}
+      location.href = local(twin.href);
+      return;
+    }
+    if (fixedLanguage) return;
+    setLanguage(next, true);
+  }));
 
   // Two themes as in the program: the dark one and warm porcelain. The choice is remembered; the head of each page
   // applies it before the first paint.
@@ -291,6 +352,7 @@
   setTheme(document.documentElement.dataset.theme === "porcelain" ? "porcelain" : "dark");
   setLanguage(preferredLanguage());
   window.addEventListener("storage", event => {
+    if (fixedLanguage) return;
     if (event.key === storageKey && (event.newValue === "ru" || event.newValue === "en")) setLanguage(event.newValue);
   });
 

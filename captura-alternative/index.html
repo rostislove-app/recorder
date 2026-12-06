@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>try { const t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("rostislove-theme"); if (t === "porcelain") document.documentElement.dataset.theme = "porcelain"; } catch (e) {}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131319">
+  <meta name="description" content="Captura is no longer maintained. Rostislove Recorder is a free recorder for Windows 10 and 11 that shows keys and clicks in the video, with no watermark.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rostislove Recorder">
+  <meta property="og:url" content="https://rostislove.app/captura-alternative/">
+  <meta property="og:title" content="Captura alternative for Windows with keystrokes and clicks">
+  <meta property="og:description" content="Captura is no longer maintained. Rostislove Recorder is a free recorder for Windows 10 and 11 that shows keys and clicks in the video, with no watermark.">
+  <meta property="og:image" content="https://rostislove.app/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rostislove.app/captura-alternative/">
+  <link rel="alternate" hreflang="en" href="https://rostislove.app/captura-alternative/">
+  <link rel="alternate" hreflang="ru" href="https://rostislove.app/ru/zamena-captura/">
+  <link rel="alternate" hreflang="x-default" href="https://rostislove.app/captura-alternative/">
+  <title>Captura alternative for Windows with keystrokes and clicks | Rostislove Recorder</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Captura still safe to use?","acceptedAnswer":{"@type":"Answer","text":"The author says Captura gets no security patches and that you use it at your own risk, especially on sensitive systems. For anything important, he recommends a maintained alternative."}},{"@type":"Question","name":"Does Captura work on Windows 11?","acceptedAnswer":{"@type":"Answer","text":"The author warns it may not work correctly on newer versions of Windows. We haven't tested it ourselves."}},{"@type":"Question","name":"Where can I still download Captura?","acceptedAnswer":{"@type":"Answer","text":"Old releases are on its GitHub page. Be careful with copies under other names. The author wrote that renamed versions of Captura were sold on the Windows Store without his permission."}},{"@type":"Question","name":"Is there an official successor?","acceptedAnswer":{"@type":"Answer","text":"Captura Web Recorder, which runs in a browser. It records the screen, webcam and sound, but can't show keystrokes."}},{"@type":"Question","name":"Is Rostislove Recorder open source like Captura?","acceptedAnswer":{"@type":"Answer","text":"No, the code is closed. If that's a dealbreaker, OBS with input-overlay is open source."}},{"@type":"Question","name":"Can it save AVI like Captura did?","acceptedAnswer":{"@type":"Answer","text":"No. It saves MP4, MKV, MOV, WebM and GIF."}},{"@type":"Question","name":"Is it really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No watermark, no account, no ads and no time limit."}}]}</script>
+</head>
+<body data-page="article">
+  <a class="skip" href="#main" data-text="skip">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="../" aria-label="Rostislove Recorder">
+      <img src="../images/mark.png" width="44" height="44" alt="">
+      <span class="wordmark small" aria-hidden="true"><span class="name"><span>Rost</span><span class="is">is</span><span>love</span></span><span class="recorder">RECORDER</span></span>
+    </a>
+    <div class="controls">
+    <nav class="languages themes" aria-label="Theme" data-label="theme">
+      <button type="button" data-theme-choice="dark" data-label="themeDark" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A6 6 0 0 1 6.4 2.5a6 6 0 1 0 7.1 7.1z"/></svg><span data-text="themeDark">Dark</span></button>
+      <button type="button" data-theme-choice="porcelain" data-label="themePorcelain" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg><span data-text="themePorcelain">Porcelain</span></button>
+    </nav>
+    <nav class="languages" aria-label="Language" data-label="language">
+      <button type="button" lang="ru" data-language="ru" aria-pressed="false">RU</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="true">EN</button>
+    </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap article">
+<h1>A Captura alternative for Windows 10 and 11</h1>
+<p class="lead">Captura is no longer maintained. Its last stable release, 8.0.0, came out on November 10, 2018, and the last beta followed in March 2020. If you used it to show keystrokes and mouse clicks in your recordings, Rostislove Recorder does that on Windows 10 and 11 for free, with no watermark. If open source matters to you, OBS Studio with the input-overlay plugin is the closest match.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Download</a><p class="platform" data-text="platform">Windows 10 and 11, 107 MB, version 2.10. No account, no ads, no watermark.</p></div>
+<figure><img src="../images/scene-en.png" width="930" height="795" alt="Recording frame with pressed keys, camera silhouette and controls"></figure>
+<h2>What happened to Captura</h2>
+<p>Captura, by Mathew Sachin, is a free, open-source screen recorder for Windows under the MIT license. It records the screen, a window or a region, mixes mic and speaker audio, adds a webcam, and shows mouse clicks and keystrokes. It saves AVI, GIF and MP4 and takes screenshots too. Search engines still suggest it when people look for a recorder that shows keys.</p>
+<p>Here's what its GitHub page and the author's own posts say today.</p>
+<ul>
+<li>The last stable release is 8.0.0, from November 10, 2018. The 9.0 versions never left beta, and the last of them, 9.0.0-beta4, came out on March 26, 2020.</li>
+<li>In April 2023 the author wrote that development stopped around 2019. He was the only contributor and burned out. Renamed copies of Captura were also being sold on the Windows Store without credit to the license.</li>
+<li>He says there will be no bug fixes, new features or security patches, that Captura may not work correctly on newer versions of Windows, and that you use it at your own risk, especially on sensitive systems.</li>
+<li>The README, updated in April 2026, says the repository is no longer actively maintained. The repository isn't archived and old releases can still be downloaded, but the latest commits are automated library updates, not new versions.</li>
+<li>The author points to Captura Web Recorder, a browser-based successor. It records the screen, webcam, mic and system sound to WebM or MP4, but it can't show keystrokes, because a browser tab can't see keys pressed outside it. The author notes that desktop apps still handle keystrokes better.</li>
+<li>Besides the web recorder, he recommends OBS Studio, ShareX and ScreenToGif.</li>
+</ul>
+<h2>What carries over to Rostislove Recorder</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">What you used in Captura</th><th scope="col">In Rostislove Recorder</th></tr></thead>
+<tbody>
+<tr><th scope="row">Keystrokes in the video</th><td>Yes, as labels. Off until you turn them on, then placed in a row or a column with the size and transparency you like</td></tr>
+<tr><th scope="row">Mouse clicks</th><td>Yes, mouse buttons and scroll</td></tr>
+<tr><th scope="row">Screen, window or region</th><td>Yes</td></tr>
+<tr><th scope="row">Mic and speaker audio together</th><td>Yes, each with its own volume, and the mic has noise reduction</td></tr>
+<tr><th scope="row">Webcam</th><td>Yes, as a circle, a square or a wide frame you can move and resize</td></tr>
+<tr><th scope="row">AVI, GIF, MP4</th><td>MP4, MKV, MOV, WebM and GIF. No AVI</td></tr>
+<tr><th scope="row">Hotkeys</th><td>Yes. Ctrl+Alt+R records, Ctrl+Alt+M, N and B handle the mic, computer sound and all sound, Ctrl+Alt+K the camera</td></tr>
+<tr><th scope="row">Open source, MIT</th><td>No, the code is closed</td></tr>
+<tr><th scope="row">Many interface languages</th><td>English and Russian</td></tr>
+</tbody>
+</table></div>
+<p>A few more things you'll notice. When you stop, the video is already on your clipboard, so Ctrl+V puts it into a chat. You trim the start and end in the card that opens after recording, and one button makes a GIF. Hardware encoding works on NVIDIA, Intel and AMD graphics. Letters typed into standard Windows password fields don't show in the key labels, and keys pressed during a pause stay out of the video.</p>
+<h2>Switching from Captura</h2>
+<ol>
+<li>Download Rostislove Recorder from <a href="../">rostislove.app</a> or install it from Microsoft Store. It runs on 64-bit Windows 10 and 11. The installer from the site has no paid code signature, so Windows shows a blue SmartScreen window. Click "More info", then "Run anyway". The Store version installs without it.</li>
+<li>Press Ctrl+Alt+R and select an area, or pick the whole screen or a window.</li>
+<li>Turn on key display with the keyboard button on the panel. Choose the position, a row or a column, the size and the transparency.</li>
+<li>Turn on the mic, computer sound and camera as you need them.</li>
+<li>Start with the panel button or Ctrl+Alt+R. After the countdown you're recording. Pause any time, and adjust the frame or the camera while paused.</li>
+<li>Press Ctrl+Alt+R to stop, then paste, trim or make a GIF.</li>
+</ol>
+<h2>Other ways to replace Captura</h2>
+<p>OBS Studio with input-overlay is the closest open-source replacement. OBS is free and runs on Windows, macOS and Linux, and the input-overlay plugin shows keyboard, mouse and gamepad input. Its latest release, 5.1.3, came out on October 29, 2026 for 64-bit Windows and Linux, and recent versions need OBS 33 or newer. You also get live streaming and complex scenes. In exchange you set up a scene, a capture source and the overlay before you record.</p>
+<p>ShareX is free and open source, takes screenshots, records video and GIFs, and uploads to many services. Showing keys isn't one of its tools, so for that you'd run Carnac or Keyviz next to it.</p>
+<p>Captura Web Recorder needs no install and runs in Chrome, Edge or Firefox on a desktop. It can't show keystrokes.</p>
+<p>Carnac and Keyviz only draw keys on screen, so you pair them with any recorder. Carnac's last release, 2.3.13, came out on June 20, 2020. Keyviz is active, with version 2.1.2 from November 24, 2026 for Windows and macOS, and it also shows clicks and scroll. A $9 Pro version adds styles and animations.</p>
+<p>Snipping Tool and Xbox Game Bar are built into Windows and record without a watermark, but they don't show keys or clicks.</p>
+<p>To be fair, Captura is stronger in places. It's open source, comes in many languages, takes screenshots and has a command-line mode. If any of that is what you need, OBS or ShareX will suit you better.</p>
+<h2>What Rostislove Recorder can't do yet</h2>
+<p>It doesn't stream live and has no multi-track editor. It doesn't show gamepad buttons. There's no cloud or team share links, and no version for Mac or Linux.</p>
+<h2>Questions</h2>
+<h3>Is Captura still safe to use?</h3>
+<p>The author says Captura gets no security patches and that you use it at your own risk, especially on sensitive systems. For anything important, he recommends a maintained alternative.</p>
+<h3>Does Captura work on Windows 11?</h3>
+<p>The author warns it may not work correctly on newer versions of Windows. We haven't tested it ourselves.</p>
+<h3>Where can I still download Captura?</h3>
+<p>Old releases are on its GitHub page. Be careful with copies under other names. The author wrote that renamed versions of Captura were sold on the Windows Store without his permission.</p>
+<h3>Is there an official successor?</h3>
+<p>Captura Web Recorder, which runs in a browser. It records the screen, webcam and sound, but can't show keystrokes.</p>
+<h3>Is Rostislove Recorder open source like Captura?</h3>
+<p>No, the code is closed. If that's a dealbreaker, OBS with input-overlay is open source.</p>
+<h3>Can it save AVI like Captura did?</h3>
+<p>No. It saves MP4, MKV, MOV, WebM and GIF.</p>
+<h3>Is it really free?</h3>
+<p>Yes. No watermark, no account, no ads and no time limit.</p>
+<h2>Who made it</h2>
+<p>Rostislav is a 3D artist and AI producer who worked on Atomic Heart and S.T.A.L.K.E.R. 2. He built Rostislove Recorder for himself and records his screen for his team every day. Version 2.10 is free at <a href="../">rostislove.app</a> and also in Microsoft Store.</p>
+<p>Captura helped a lot of people explain things on screen. We hope you find a new home for your recordings, here or anywhere else.</p>
+<p class="slogan">Record with love</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Download</a><p class="platform" data-text="platform">Windows 10 and 11, 107 MB, version 2.10. No account, no ads, no watermark.</p></div>
+    <nav class="related" aria-label="See also">
+      <h2>See also</h2>
+      <ul>
+        <li><a href="../show-keystrokes/">Show keystrokes and clicks in a screen recording on Windows</a></li>
+        <li><a href="../free-screen-recorder-no-watermark/">Free screen recorder for Windows 11 with no watermark</a></li>
+        <li><a href="../obs-alternative/">Simple OBS alternative for short screen recordings</a></li>
+        <li><a href="../loom-alternative/">Free Loom alternative for Windows, no account needed</a></li>
+        <li><a href="../sharex-alternative/">ShareX alternative for screen recording on Windows</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-top"><a href="../privacy.html?lang=en" data-text="privacy">Privacy policy</a><span class="copyright">© 2026 Rostislav Beklemyshev</span></div>
+    <p class="license"><span data-text="ffmpeg">Powered by FFmpeg under the </span><a href="https://ffmpeg.org/legal.html" data-text="license">GPL v3 license</a>.</p>
+  </footer>
+</body>
+</html>

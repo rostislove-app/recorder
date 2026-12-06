@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <script>try { const t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("rostislove-theme"); if (t === "porcelain") document.documentElement.dataset.theme = "porcelain"; } catch (e) {}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131319">
+  <meta name="description" content="Короткие записи экрана в Windows без сцен и источников. Окно, область или весь экран, звук, камера и клавиши в ролике. Бесплатно, без водяного знака.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rostislove Recorder">
+  <meta property="og:url" content="https://rostislove.app/ru/zamena-obs/">
+  <meta property="og:title" content="Простая альтернатива OBS для коротких записей экрана">
+  <meta property="og:description" content="Короткие записи экрана в Windows без сцен и источников. Окно, область или весь экран, звук, камера и клавиши в ролике. Бесплатно, без водяного знака.">
+  <meta property="og:image" content="https://rostislove.app/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rostislove.app/ru/zamena-obs/">
+  <link rel="alternate" hreflang="en" href="https://rostislove.app/obs-alternative/">
+  <link rel="alternate" hreflang="ru" href="https://rostislove.app/ru/zamena-obs/">
+  <link rel="alternate" hreflang="x-default" href="https://rostislove.app/obs-alternative/">
+  <title>Простая альтернатива OBS для коротких записей экрана | Rostislove Recorder</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../../images/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Чем записать экран в Windows проще, чем в OBS?","acceptedAnswer":{"@type":"Answer","text":"Rostislove Recorder. Это бесплатная программа для Windows 10 и 11, сделанная под короткие ролики. Сцены и источники настраивать не нужно, выбираете, что записать, и нажимаете Ctrl+Alt+R."}},{"@type":"Question","name":"Можно записать только одно окно?","acceptedAnswer":{"@type":"Answer","text":"Да. Программа пишет весь экран, одно окно или любую область, с частотой 10, 15, 30 или 60 кадров в секунду."}},{"@type":"Question","name":"Пишет ли она микрофон и звук компьютера одновременно?","acceptedAnswer":{"@type":"Answer","text":"Да. Можно включить оба, у каждого своя громкость, а микрофон проходит через шумоподавление. Ctrl+Alt+B включает и выключает весь звук разом."}},{"@type":"Question","name":"Как показать нажатые клавиши без плагинов OBS?","acceptedAnswer":{"@type":"Answer","text":"Перед записью включите показ кнопкой с клавиатурой. Клавиши, кнопки мыши и прокрутка появятся в ролике табличками, их место, размер и прозрачность настраиваются."}},{"@type":"Question","name":"Это правда бесплатно? Нет водяного знака или ограничения по времени?","acceptedAnswer":{"@type":"Answer","text":"Бесплатно. Водяного знака, аккаунта, рекламы и лимита времени нет."}},{"@type":"Question","name":"В каких форматах сохраняется запись?","acceptedAnswer":{"@type":"Answer","text":"MP4, MKV, MOV, WebM и GIF. Аппаратное кодирование работает на видеокартах NVIDIA, Intel и AMD."}},{"@type":"Question","name":"Можно ли через неё стримить?","acceptedAnswer":{"@type":"Answer","text":"Нет. Эфиров, сцен и монтажа на нескольких дорожках в программе нет. Для стримов берите OBS."}},{"@type":"Question","name":"Куда уходят мои записи?","acceptedAnswer":{"@type":"Answer","text":"Никуда. Записи остаются на вашем компьютере, аналитики в программе нет."}}]}</script>
+</head>
+<body data-page="article">
+  <a class="skip" href="#main" data-text="skip">К содержимому</a>
+  <header class="header wrap">
+    <a class="brand" href="../" aria-label="Rostislove Recorder">
+      <img src="../../images/mark.png" width="44" height="44" alt="">
+      <span class="wordmark small" aria-hidden="true"><span class="name"><span>Rost</span><span class="is">is</span><span>love</span></span><span class="recorder">RECORDER</span></span>
+    </a>
+    <div class="controls">
+    <nav class="languages themes" aria-label="Оформление" data-label="theme">
+      <button type="button" data-theme-choice="dark" data-label="themeDark" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A6 6 0 0 1 6.4 2.5a6 6 0 1 0 7.1 7.1z"/></svg><span data-text="themeDark">Тёмная</span></button>
+      <button type="button" data-theme-choice="porcelain" data-label="themePorcelain" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg><span data-text="themePorcelain">Фарфор</span></button>
+    </nav>
+    <nav class="languages" aria-label="Язык" data-label="language">
+      <button type="button" lang="ru" data-language="ru" aria-pressed="true">RU</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="false">EN</button>
+    </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap article">
+<h1>Чем записать экран проще OBS</h1>
+<p class="lead">Rostislove Recorder проще OBS, если вам нужна короткая запись экрана в Windows. Выбираете окно, область или весь экран, нажимаете Ctrl+Alt+R, а после остановки ролик уже лежит в буфере обмена, и Ctrl+V вставляет его в чат. Программа бесплатная, без водяного знака, аккаунта и лимита времени, но эфиров и нескольких источников в ней нет, для них OBS остаётся лучшим выбором.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Скачать</a><p class="platform" data-text="platform">Windows 10 и 11, 107 МБ, версия 2.10. Без аккаунта, рекламы и водяного знака.</p></div>
+<figure><img src="../../images/scene-ru.png" width="930" height="795" alt="Рамка записи с нажатыми клавишами, силуэт в кружке камеры и панель управления"></figure>
+<h2>Кому подойдёт</h2>
+<p>Тем, кто записывает короткие ролики для конкретного человека или своей команды. Показать разработчику ошибку, коллеге несколько шагов в Blender, ответить видео там, где текстом вышел бы длинный абзац. Запись начинается за секунду, вы говорите поверх, при желании ставите своё лицо в угол и отправляете ролик без монтажа.</p>
+<p>Для эфиров программа не подойдёт, как и для сцен из нескольких камер, картинок и текста, сведения звука из многих источников и монтажа на нескольких дорожках. На Mac и Linux она не работает. Если ваша работа в этом, OBS подходит лучше, и менять его незачем.</p>
+<h2>OBS и Rostislove Recorder рядом</h2>
+<p>Обе программы бесплатные. У OBS открытый код, он работает на Windows, macOS и Linux. Код Rostislove Recorder закрыт, программа работает на 64-битных Windows 10 и 11. В колонке OBS описана версия 33 по данным obsproject.com и списка выпусков OBS на начало декабря 2026 года.</p>
+<div class="table"><table>
+<thead><tr><th scope="col"></th><th scope="col">OBS Studio 33</th><th scope="col">Rostislove Recorder 2.10</th></tr></thead>
+<tbody>
+<tr><th scope="row">Перед первой записью</th><td>Добавить в сцену источник захвата экрана или окна и запустить запись</td><td>Выбрать экран, окно или область и нажать Ctrl+Alt+R</td></tr>
+<tr><th scope="row">Клавиши в ролике</th><td>Своего показа нет, его добавляет плагин input-overlay для Windows и Linux</td><td>Клавиши, кнопки мыши и прокрутка видны табличками прямо в ролике</td></tr>
+<tr><th scope="row">Камера</th><td>Источник видеозахвата, который вы ставите и обрезаете в сцене</td><td>Кружок, квадрат или широкий кадр поверх записи, двигается и растягивается</td></tr>
+<tr><th scope="row">Микрофон и звук компьютера</th><td>Микшер с фильтрами для каждого источника, среди них шумоподавление</td><td>Микрофон с шумоподавлением и звук компьютера, у каждого своя громкость</td></tr>
+<tr><th scope="row">После остановки</th><td>Файл сохраняется в папку записей</td><td>Ролик копируется в буфер обмена, Ctrl+V кладёт его в чат</td></tr>
+<tr><th scope="row">Гифка и обрезка</th><td>Встроенных нет, нужна другая программа</td><td>Гифка одной кнопкой, начало и конец обрезаются в карточке после записи</td></tr>
+<tr><th scope="row">Эфиры, сцены, несколько источников</th><td>Есть</td><td>Нет</td></tr>
+<tr><th scope="row">Аппаратное кодирование</th><td>NVIDIA NVENC, AMD AMF, Intel Quick Sync</td><td>NVIDIA, Intel и AMD</td></tr>
+</tbody>
+</table></div>
+<p>Ещё в Rostislove Recorder есть отсчёт перед записью и пауза, на которой можно поправить рамку и кружок камеры. Панель сворачивается в тонкую полоску и не мешает работать. Интерфейс на русском и английском, темы тёмная и светлая.</p>
+<h2>Где OBS сильнее</h2>
+<p>OBS сделан для производства видео и эфиров, и с этим он справляется отлично. Если вам важно что-то из списка, оставайтесь на нём.</p>
+<ul>
+<li>Эфиры. Rostislove Recorder стримить не умеет совсем.</li>
+<li>Сцены и источники. Сцен можно сделать сколько угодно и собрать их из захвата окон, картинок, текста, окон браузера, веб-камер и карт захвата, переключать с переходами и готовить следующую в Studio Mode.</li>
+<li>Звук. У каждого источника свои фильтры, например шумовой гейт, шумоподавление и усиление, работают и VST-плагины.</li>
+<li>Плагины и скрипты. Нативные плагины и скрипты на Lua и Python расширяют OBS почти в любую сторону. Показ клавиш там тоже делается плагином.</li>
+<li>Настройки кодирования. OBS позволяет подробно настроить управление битрейтом и качество для NVENC, AMF и Quick Sync.</li>
+<li>Системы. OBS с открытым кодом и есть для Windows, macOS и Linux.</li>
+</ul>
+<p>Если OBS у вас уже настроен и нравится, пользуйтесь им и дальше. Rostislove Recorder нужен в те моменты, когда открывать OBS ради ролика на сорок секунд не хочется.</p>
+<h2>Клавиши без плагинов</h2>
+<p>Когда показываешь сочетание клавиш, зритель обычно не видит, что именно нажато. Rostislove Recorder выводит каждую клавишу, кнопку мыши и прокрутку небольшой табличкой прямо в ролик. Показ выключен, пока вы не включите его кнопкой с клавиатурой. Таблички можно передвинуть, сделать крупнее или мельче и прозрачнее.</p>
+<p>Нажатия попадают только в видео. Программа их никуда не записывает и не отправляет. Буквы в стандартных полях пароля Windows она не показывает.</p>
+<p>В OBS для этого обычно ставят плагин input-overlay. Свежие версии плагина требуют OBS 33 или новее и работают на Windows и Linux. Его устанавливают, добавляют в сцену его источник и выбирают пресет.</p>
+<h2>Как перейти за минуту</h2>
+<ol>
+<li>Скачайте Rostislove Recorder на <a href="../">rostislove.app</a> или установите из Microsoft Store. У установщика с сайта нет платной подписи, поэтому Windows покажет синее окно SmartScreen. Нажмите "Подробнее", затем "Выполнить в любом случае". Из Microsoft Store программа ставится без этого окна.</li>
+<li>Откройте программу и выберите весь экран, окно или область.</li>
+<li>Включите то, что нужно. Микрофон Ctrl+Alt+M, звук компьютера Ctrl+Alt+N, камера Ctrl+Alt+K, таблички клавиш включаются кнопкой с клавиатурой.</li>
+<li>Нажмите Ctrl+Alt+R. После отсчёта начнётся запись. Если нужна передышка, ставьте паузу.</li>
+<li>Остановите запись, перейдите в чат и нажмите Ctrl+V. Лишнее в начале или в конце обрежьте в карточке, которая появляется после записи. Гифка делается одной кнопкой.</li>
+</ol>
+<p>OBS удалять не нужно. Пусть остаётся для эфиров и сцен.</p>
+<h2>Вопросы</h2>
+<h3>Чем записать экран в Windows проще, чем в OBS?</h3>
+<p>Rostislove Recorder. Это бесплатная программа для Windows 10 и 11, сделанная под короткие ролики. Сцены и источники настраивать не нужно, выбираете, что записать, и нажимаете Ctrl+Alt+R.</p>
+<h3>Можно записать только одно окно?</h3>
+<p>Да. Программа пишет весь экран, одно окно или любую область, с частотой 10, 15, 30 или 60 кадров в секунду.</p>
+<h3>Пишет ли она микрофон и звук компьютера одновременно?</h3>
+<p>Да. Можно включить оба, у каждого своя громкость, а микрофон проходит через шумоподавление. Ctrl+Alt+B включает и выключает весь звук разом.</p>
+<h3>Как показать нажатые клавиши без плагинов OBS?</h3>
+<p>Перед записью включите показ кнопкой с клавиатурой. Клавиши, кнопки мыши и прокрутка появятся в ролике табличками, их место, размер и прозрачность настраиваются.</p>
+<h3>Это правда бесплатно? Нет водяного знака или ограничения по времени?</h3>
+<p>Бесплатно. Водяного знака, аккаунта, рекламы и лимита времени нет.</p>
+<h3>В каких форматах сохраняется запись?</h3>
+<p>MP4, MKV, MOV, WebM и GIF. Аппаратное кодирование работает на видеокартах NVIDIA, Intel и AMD.</p>
+<h3>Можно ли через неё стримить?</h3>
+<p>Нет. Эфиров, сцен и монтажа на нескольких дорожках в программе нет. Для стримов берите OBS.</p>
+<h3>Куда уходят мои записи?</h3>
+<p>Никуда. Записи остаются на вашем компьютере, аналитики в программе нет.</p>
+<h2>Кто сделал</h2>
+<p>Меня зовут Ростислав, я 3D-художник и AI-продюсер, работал над Atomic Heart и S.T.A.L.K.E.R. 2. Программу сделал для себя, потому что каждый день записываю экран для команды. Теперь ею может бесплатно пользоваться кто угодно.</p>
+<p>Скачать можно на <a href="../">rostislove.app</a>, программа есть и в Microsoft Store.</p>
+<p>Пусть следующий ролик займёт у вас меньше времени, чем сообщение, которое он заменит. Снимайте с любовью.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Скачать</a><p class="platform" data-text="platform">Windows 10 и 11, 107 МБ, версия 2.10. Без аккаунта, рекламы и водяного знака.</p></div>
+    <nav class="related" aria-label="Смотрите также">
+      <h2>Смотрите также</h2>
+      <ul>
+        <li><a href="../../ru/pokaz-klavish/">Запись экрана с показом нажатых клавиш и кликов</a></li>
+        <li><a href="../../ru/zapis-ekrana-bez-vodyanogo-znaka/">Бесплатная запись экрана без водяного знака для Windows</a></li>
+        <li><a href="../../ru/zamena-captura/">Чем заменить Captura, запись экрана с показом клавиш</a></li>
+        <li><a href="../../ru/zamena-loom/">Бесплатная замена Loom для Windows без аккаунта</a></li>
+        <li><a href="../../ru/zamena-sharex/">Замена ShareX для записи видео с экрана в Windows</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-top"><a href="../../privacy.html?lang=ru" data-text="privacy">Политика конфиденциальности</a><span class="copyright">© 2026 Rostislav Beklemyshev</span></div>
+    <p class="license"><span data-text="ffmpeg">Внутри работает FFmpeg по </span><a href="https://ffmpeg.org/legal.html" data-text="license">лицензии GPL v3</a>.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru" data-home="ru">
+<head>
+  <meta charset="utf-8">
+  <script>
+    window.SITE_CONFIG = {
+      SITE_URL: "https://rostislove.app/",
+      STORE_URL: "https://apps.microsoft.com/detail/9MTJ2QNSQCQ9",
+      EXE_URL: "https://github.com/rostislove-app/recorder/releases/latest/download/Rostislove.Recorder.Setup.exe",
+      GUMROAD_URL: "https://rostislove.gumroad.com/l/recorder",
+      CONTACT_EMAIL: "hello@rostislove.app"
+    };
+    if (new URLSearchParams(location.search).get("config") === "1") document.documentElement.hidden = true;
+  </script>
+  <script>try { const t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("rostislove-theme"); if (t === "porcelain") document.documentElement.dataset.theme = "porcelain"; } catch (e) {}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131319">
+  <meta name="description" content="Бесплатная запись экрана для Windows 10 и 11. Нажатые клавиши и клики видны прямо в ролике, камера кружком, ролик сразу в буфере. Без водяного знака.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Rostislove Recorder">
+  <meta property="og:url" content="https://rostislove.app/ru/">
+  <meta property="og:title" content="Запись экрана с показом клавиш для Windows, бесплатно">
+  <meta property="og:description" content="Бесплатная запись экрана для Windows 10 и 11. Нажатые клавиши и клики видны прямо в ролике, камера кружком, ролик сразу в буфере. Без водяного знака.">
+  <meta property="og:image" content="https://rostislove.app/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Рамка записи с нажатыми клавишами на табличках и панель записи Rostislove Recorder">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rostislove.app/ru/">
+  <link rel="alternate" hreflang="en" href="https://rostislove.app/">
+  <link rel="alternate" hreflang="ru" href="https://rostislove.app/ru/">
+  <link rel="alternate" hreflang="x-default" href="https://rostislove.app/">
+  <title>Запись экрана с показом клавиш для Windows, бесплатно | Rostislove Recorder</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-text="skip">К содержимому</a>
+  <header class="header wrap">
+    <a class="brand" href="./" aria-label="Rostislove Recorder">
+      <img src="../images/mark.png" width="44" height="44" alt="">
+      <span class="wordmark small" aria-hidden="true"><span class="name"><span>Rost</span><span class="is">is</span><span>love</span></span><span class="recorder">RECORDER</span></span>
+    </a>
+    <div class="controls">
+    <nav class="languages themes" aria-label="Оформление" data-label="theme">
+      <button type="button" data-theme-choice="dark" data-label="themeDark" aria-pressed="true" aria-label="Тёмная"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A6 6 0 0 1 6.4 2.5a6 6 0 1 0 7.1 7.1z"/></svg><span data-text="themeDark">Тёмная</span></button>
+      <button type="button" data-theme-choice="porcelain" data-label="themePorcelain" aria-pressed="false" aria-label="Фарфор"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg><span data-text="themePorcelain">Фарфор</span></button>
+    </nav>
+    <nav class="languages" aria-label="Язык" data-label="language">
+      <button type="button" lang="ru" data-language="ru" aria-pressed="true">RU</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="false">EN</button>
+    </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="product-name">
+      <div class="hero-copy">
+        <h1 id="product-name" class="headline" data-text="headline">Запись экрана, где видно, что вы нажимаете</h1>
+        <p class="intro" data-text="intro">Бесплатная программа для Windows. Сочетания клавиш и клики появляются прямо в ролике, рядом ваше лицо в кружке камеры. После остановки ролик уже в буфере, Ctrl+V, и он в чате.</p>
+        <a class="support-button" href="#download" data-text="download">Скачать</a>
+        <p class="platform" data-text="platform">Windows 10 и 11, 107 МБ, версия 2.10. Без аккаунта, рекламы и водяного знака.</p>
+        <p class="slogan" data-text="slogan">Снимайте с любовью</p>
+      </div>
+      <figure class="hero-art">
+        <img id="scene" src="../images/scene-ru.png" width="930" height="795" alt="Рамка записи с нажатыми клавишами, силуэт в кружке камеры и панель управления" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="features" aria-label="Что умеет программа" data-label="features">
+      <article class="feature feature-wide">
+        <div class="feature-art"><img src="../images/keys.png" width="360" height="96" alt="" loading="lazy"></div>
+        <div>
+          <h2 data-text="keysTitle">Видно, что вы нажали</h2>
+          <p data-text="keysBody">Сочетания клавиш и клики мыши появляются табличками прямо в ролике, и зрителю не нужно переспрашивать.</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="feature-art"><span class="keycaps" aria-hidden="true"><kbd>Ctrl</kbd><span>+</span><kbd>V</kbd></span></div>
+        <h2 data-text="clipTitle">Стоп, Ctrl+V, и ролик в чате</h2>
+        <p data-text="clipBody">После остановки ролик уже в буфере. Гифка для задачи, README или Discord делается одной кнопкой.</p>
+      </article>
+      <article class="feature">
+        <div class="feature-art"><img src="../images/camera.png" width="172" height="88" alt="" loading="lazy"></div>
+        <h2 data-text="camTitle">Лицо в кружке поверх экрана</h2>
+        <p data-text="camBody">Как кружок в Telegram, только поверх записи. Голос с шумоподавлением и звук компьютера в том же ролике.</p>
+      </article>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" data-text="faqTitle">Вопросы</h2>
+      <details><summary data-text="q1">Это бесплатно?</summary><p data-text="a1">Да. Всё, что есть в программе, бесплатно, без водяного знака, аккаунта и лимита времени. Сумма на странице загрузки это добровольная поддержка, за неё ничего не открывается.</p></details>
+      <details><summary data-text="q2">Почему Windows показывает синее окно?</summary><p data-text="a2">Его видит каждая новая программа без платной подписи. Нажмите "Подробнее", затем "Выполнить в любом случае". Не хотите этого окна, ставьте из Microsoft Store. Там программу проверил Microsoft, и она обновляется сама.</p></details>
+      <details><summary data-text="q3">Зачем, если есть OBS?</summary><p data-text="a3">Для эфиров и длинных уроков со сценами OBS сильнее. Здесь задача короче. Ctrl+Alt+R, обвели область, рассказали, стоп, Ctrl+V. Клавиши без плагина, камера без сцены.</p></details>
+      <details><summary data-text="q4">Что программа делает с нажатыми клавишами?</summary><p data-text="a4">Видит нажатия, только пока показ включён кнопкой и на экране рамка записи. Никуда их не записывает и не отправляет. Буквы в стандартных полях пароля Windows не показывает. Перед вводом пароля в браузере нажмите паузу, на паузе ничего не рисуется.</p></details>
+      <details><summary data-text="q5">Куда сохраняются записи и уходит ли что-то в сеть?</summary><p data-text="a5">Записи остаются на вашем компьютере, в папке, которую вы выбрали. Аккаунтов, рекламы и аналитики нет. Копия с сайта через минуту после запуска и потом дважды в день спрашивает у сайта номер новой версии, копия из Store не делает и этого.</p></details>
+    </section>
+    <section class="download" id="download" aria-labelledby="download-title">
+      <div class="download-heading">
+        <img src="../images/mark.png" width="88" height="88" alt="" loading="lazy">
+        <div><h2 id="download-title" data-text="downloadTitle">Скачайте Rostislove Recorder</h2><p id="pay-hint" data-text="payHint">Понимаем, сначала хочется попробовать. Если понравится, возвращайтесь и поддержите.</p></div>
+      </div>
+      <div class="pay">
+        <p class="pay-label" data-paid data-text="payLabel">Выберите сумму</p>
+        <div class="amounts" data-paid>
+          <label class="amount"><input type="radio" name="amount" value="10" checked><span>$10</span></label>
+          <label class="amount"><input type="radio" name="amount" value="5"><span>$5</span></label>
+          <label class="amount"><input type="radio" name="amount" value="0"><span data-text="freeAmount">Бесплатно</span></label>
+          <label class="amount"><input type="radio" name="amount" value="custom"><span data-text="custom">Своя сумма</span><span class="custom-field">$<input id="custom-amount" type="number" inputmode="decimal" min="0" step="1" value="20" data-label="customLabel" aria-label="Своя сумма в долларах"></span></label>
+        </div>
+        <button type="button" class="support-button pay-button" id="pay-button" data-paid>Оплатить $10</button>
+        <p class="blue-window"><span data-text="blueWindow">Установщик пока без платной подписи, поэтому Windows может показать синее окно. Нажмите "Подробнее", затем "Выполнить в любом случае". Если не хотите этого окна, </span><a data-link="STORE_URL" data-text="blueWindowStore">ставьте из Microsoft Store</a>.</p>
+        <div class="downloads" id="downloads" hidden>
+          <a class="store" data-link="STORE_URL" data-optional="STORE_URL" hidden data-label="store" aria-label="Скачать в Microsoft Store">
+            <span class="store-fallback" data-text="store">Скачать в Microsoft Store</span>
+            <img class="store-image" data-store width="210" height="64" alt="">
+          </a>
+          <div class="installer" data-optional="EXE_URL" hidden>
+            <a data-link="EXE_URL" data-text="installer">Установщик для Windows 10 и 11</a>
+            <p data-text="windowsNote">Если Windows покажет синее окно, нажмите "Подробнее", потом "Выполнить в любом случае".</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="author" aria-labelledby="author-title">
+      <h2 id="author-title" data-text="authorTitle">Кто делает</h2>
+      <p><span data-text="authorBody">Делаю программу сам. Я Ростислав, 3D-художник и AI-продюсер, среди моих проектов Atomic Heart и S.T.A.L.K.E.R. 2. Каждый день записываю экран для команды и сделал инструмент, которым самому хочется пользоваться. Пишите на </span><a data-link="CONTACT_EMAIL">hello@rostislove.app</a></p>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-top"><a href="../privacy.html?lang=ru" data-text="privacy">Политика конфиденциальности</a><a data-link="CONTACT_EMAIL" data-optional="CONTACT_EMAIL" hidden></a><span class="copyright">© 2026 Rostislav Beklemyshev</span></div>
+    <p class="license"><span data-text="ffmpeg">Внутри работает FFmpeg по </span><a href="https://ffmpeg.org/legal.html" data-text="license">лицензии GPL v3</a>.</p>
+  </footer>
+</body>
+</html>

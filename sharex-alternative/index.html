@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>try { const t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("rostislove-theme"); if (t === "porcelain") document.documentElement.dataset.theme = "porcelain"; } catch (e) {}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131319">
+  <meta name="description" content="A Windows recorder for people who use ShareX mostly for video. Keys shown in the clip, mic noise suppression, video copied to the clipboard. Free.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rostislove Recorder">
+  <meta property="og:url" content="https://rostislove.app/sharex-alternative/">
+  <meta property="og:title" content="ShareX alternative for screen recording on Windows">
+  <meta property="og:description" content="A Windows recorder for people who use ShareX mostly for video. Keys shown in the clip, mic noise suppression, video copied to the clipboard. Free.">
+  <meta property="og:image" content="https://rostislove.app/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rostislove.app/sharex-alternative/">
+  <link rel="alternate" hreflang="en" href="https://rostislove.app/sharex-alternative/">
+  <link rel="alternate" hreflang="ru" href="https://rostislove.app/ru/zamena-sharex/">
+  <link rel="alternate" hreflang="x-default" href="https://rostislove.app/sharex-alternative/">
+  <title>ShareX alternative for screen recording on Windows | Rostislove Recorder</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon.png">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can ShareX record video with sound now?","acceptedAnswer":{"@type":"Answer","text":"Yes. Since version 22.0 from October 2026, ShareX has its own recorder that doesn't need FFmpeg and records system sound, the microphone and a camera overlay."}},{"@type":"Question","name":"Can ShareX show keystrokes in a recording?","acceptedAnswer":{"@type":"Answer","text":"Its changelog up to 22.5 lists a cursor option and a mouse highlighter, with nothing about pressed keys. Rostislove Recorder shows keys, mouse buttons and scrolling as labels in the video."}},{"@type":"Question","name":"Can Rostislove Recorder take screenshots?","acceptedAnswer":{"@type":"Answer","text":"No. It records video and makes GIFs. For screenshots, keep ShareX or another tool."}},{"@type":"Question","name":"Can it upload my video and give me a link?","acceptedAnswer":{"@type":"Answer","text":"No. The video stays on your computer as a file and is copied to the clipboard when you stop, so you paste it into a chat with Ctrl+V."}},{"@type":"Question","name":"Which formats and frame rates does it support?","acceptedAnswer":{"@type":"Answer","text":"MP4, MKV, MOV, WebM and GIF, at 10, 15, 30 or 60 frames per second. Hardware encoding works on NVIDIA, Intel and AMD."}},{"@type":"Question","name":"Are my key presses saved anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. They're only drawn into the video. Nothing is logged or sent, and letters in standard Windows password fields aren't shown."}},{"@type":"Question","name":"Is it open source like ShareX?","acceptedAnswer":{"@type":"Answer","text":"No, the source code is closed. The app is free, with no ads, no account and no analytics."}},{"@type":"Question","name":"Why does Windows show a SmartScreen warning?","acceptedAnswer":{"@type":"Answer","text":"The installer on rostislove.app isn't signed with a paid certificate, so Windows shows a blue SmartScreen window. Click \"More info\" and \"Run anyway\". If you'd rather skip it, install from the Microsoft Store."}}]}</script>
+</head>
+<body data-page="article">
+  <a class="skip" href="#main" data-text="skip">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="../" aria-label="Rostislove Recorder">
+      <img src="../images/mark.png" width="44" height="44" alt="">
+      <span class="wordmark small" aria-hidden="true"><span class="name"><span>Rost</span><span class="is">is</span><span>love</span></span><span class="recorder">RECORDER</span></span>
+    </a>
+    <div class="controls">
+    <nav class="languages themes" aria-label="Theme" data-label="theme">
+      <button type="button" data-theme-choice="dark" data-label="themeDark" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A6 6 0 0 1 6.4 2.5a6 6 0 1 0 7.1 7.1z"/></svg><span data-text="themeDark">Dark</span></button>
+      <button type="button" data-theme-choice="porcelain" data-label="themePorcelain" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg><span data-text="themePorcelain">Porcelain</span></button>
+    </nav>
+    <nav class="languages" aria-label="Language" data-label="language">
+      <button type="button" lang="ru" data-language="ru" aria-pressed="false">RU</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="true">EN</button>
+    </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap article">
+<h1>A ShareX alternative for recording video</h1>
+<p class="lead">If you mostly open ShareX to record video, Rostislove Recorder is a free Windows recorder that does only that. It shows the keys and mouse buttons you press right in the clip, runs your microphone through noise suppression and puts the finished video on your clipboard, so Ctrl+V drops it into a chat. It doesn't take screenshots or upload files, and for those ShareX remains the better tool.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Download</a><p class="platform" data-text="platform">Windows 10 and 11, 107 MB, version 2.10. No account, no ads, no watermark.</p></div>
+<figure><img src="../images/scene-en.png" width="930" height="795" alt="Recording frame with pressed keys, camera silhouette and controls"></figure>
+<p>ShareX got a lot better at video this autumn. Version 22.0 came out in October 2026 with its own recorder that works without FFmpeg and records system sound, the microphone and a camera overlay. It also added a recorder bar with a start delay and a mouse highlighter. The comparison below is against ShareX 22.5 from November 26, 2026 and Rostislove Recorder 2.10.</p>
+<h2>Who it suits</h2>
+<p>It suits you if video is most of what you capture and you'd like a small program for that one job. Record the screen, your voice and maybe your face, show what you press, and get the clip into a chat without extra steps. It's especially handy for tutorials, where viewers need to see which shortcut you used.</p>
+<p>It doesn't suit you if you rely on ShareX for screenshots, OCR, annotations, scrolling capture or uploading to your own hosting. Rostislove Recorder has none of that. It also has no Mac or Linux version, and its source code is closed.</p>
+<h2>ShareX and Rostislove Recorder side by side</h2>
+<div class="table"><table>
+<thead><tr><th scope="col"></th><th scope="col">ShareX 22.5</th><th scope="col">Rostislove Recorder 2.10</th></tr></thead>
+<tbody>
+<tr><th scope="row">Main job</th><td>Screenshots, uploads and many tools, with screen recording as one of the capture methods</td><td>Screen video and GIFs only</td></tr>
+<tr><th scope="row">Sound and camera</th><td>System sound, microphone and a camera overlay</td><td>Microphone with noise suppression and computer sound, each with its own volume, camera as a circle, square or wide frame</td></tr>
+<tr><th scope="row">Keys in the video</th><td>Cursor and mouse highlighter, nothing about key display in the changelog up to 22.5</td><td>Keys, mouse buttons and scrolling as labels you can move, resize and make transparent</td></tr>
+<tr><th scope="row">When you stop</th><td>After-capture tasks you set up yourself, copying the file to the clipboard among them</td><td>The video goes to the clipboard right away</td></tr>
+<tr><th scope="row">Trimming</th><td>A separate video trimmer and a "Trim video" menu item</td><td>Start and end trimmed in the card that shows up after recording</td></tr>
+<tr><th scope="row">GIF</th><td>Native GIF recording since 22.1</td><td>One button</td></tr>
+<tr><th scope="row">Uploading</th><td>A wide range of destinations and custom uploaders</td><td>None, files stay on your computer</td></tr>
+<tr><th scope="row">Source code</th><td>Open</td><td>Closed</td></tr>
+</tbody>
+</table></div>
+<p>Both give you a moment to get ready. ShareX has a start delay on its recorder bar, and Rostislove Recorder runs a countdown. Both are free and need no account.</p>
+<h2>Where ShareX is stronger</h2>
+<p>ShareX is a whole toolbox, and most of it has nothing to do with video.</p>
+<ul>
+<li>Screenshots. Region, window, monitor, scrolling capture and auto capture, plus an image editor and pin to screen.</li>
+<li>Tools around the capture. OCR on a local engine since 22.5, QR code scanning, a GIF maker and trimmer, a video converter and a new pixel editor.</li>
+<li>Uploading. ShareX sends files to a wide range of services and to your own servers through custom uploaders, and it can shorten the link and copy it for you.</li>
+<li>Automation. After-capture and after-upload tasks chain steps the way you want.</li>
+<li>Frame rate. ShareX 22 records at up to 120 fps. Rostislove Recorder goes up to 60.</li>
+<li>Openness and reach. ShareX is open source, it's in the Microsoft Store and on Steam, and there are preview builds for macOS and Linux.</li>
+</ul>
+<p>You don't have to choose. Keep ShareX for screenshots and use Rostislove Recorder for video.</p>
+<h2>Keys and clicks in the clip</h2>
+<p>ShareX can show the cursor and highlight the mouse. Its changelog up to version 22.5 says nothing about showing pressed keys.</p>
+<p>Rostislove Recorder puts each key, mouse button and scroll into the video as a label. Turn it on with the keyboard button before you record, move the labels where they don't cover anything, and set their size and transparency.</p>
+<p>Key presses only end up in the video. They aren't logged or sent anywhere, and letters typed into standard Windows password fields aren't shown.</p>
+<h2>Switching takes a minute</h2>
+<ol>
+<li>Download Rostislove Recorder from <a href="../">rostislove.app</a> or install it from the Microsoft Store. The installer on the site has no paid code signature, so Windows shows a blue SmartScreen window. Click "More info", then "Run anyway". The Store version installs without that window.</li>
+<li>Open it and choose the whole screen, a window or an area.</li>
+<li>Turn on what you need. The microphone is Ctrl+Alt+M, computer sound Ctrl+Alt+N, the camera Ctrl+Alt+K, and the keyboard button turns on key labels.</li>
+<li>Press Ctrl+Alt+R and wait for the countdown. Pause if you need to. While paused you can move the frame and the camera.</li>
+<li>Stop, go to the chat and press Ctrl+V. If you need to trim the clip or make a GIF, do it in the card after recording.</li>
+</ol>
+<p>ShareX can stay installed for everything else.</p>
+<h2>Questions</h2>
+<h3>Can ShareX record video with sound now?</h3>
+<p>Yes. Since version 22.0 from October 2026, ShareX has its own recorder that doesn't need FFmpeg and records system sound, the microphone and a camera overlay.</p>
+<h3>Can ShareX show keystrokes in a recording?</h3>
+<p>Its changelog up to 22.5 lists a cursor option and a mouse highlighter, with nothing about pressed keys. Rostislove Recorder shows keys, mouse buttons and scrolling as labels in the video.</p>
+<h3>Can Rostislove Recorder take screenshots?</h3>
+<p>No. It records video and makes GIFs. For screenshots, keep ShareX or another tool.</p>
+<h3>Can it upload my video and give me a link?</h3>
+<p>No. The video stays on your computer as a file and is copied to the clipboard when you stop, so you paste it into a chat with Ctrl+V.</p>
+<h3>Which formats and frame rates does it support?</h3>
+<p>MP4, MKV, MOV, WebM and GIF, at 10, 15, 30 or 60 frames per second. Hardware encoding works on NVIDIA, Intel and AMD.</p>
+<h3>Are my key presses saved anywhere?</h3>
+<p>No. They're only drawn into the video. Nothing is logged or sent, and letters in standard Windows password fields aren't shown.</p>
+<h3>Is it open source like ShareX?</h3>
+<p>No, the source code is closed. The app is free, with no ads, no account and no analytics.</p>
+<h3>Why does Windows show a SmartScreen warning?</h3>
+<p>The installer on <a href="../">rostislove.app</a> isn't signed with a paid certificate, so Windows shows a blue SmartScreen window. Click "More info" and "Run anyway". If you'd rather skip it, install from the Microsoft Store.</p>
+<h2>Who made it</h2>
+<p>I'm Rostislav, a 3D artist and AI producer. I worked on Atomic Heart and S.T.A.L.K.E.R. 2. I built this recorder for myself because I record my screen for my team every day, and now anyone can use it for free.</p>
+<p>Download it at <a href="../">rostislove.app</a>. It's also in the Microsoft Store.</p>
+<p>I hope your tutorials get a little clearer once people can see the keys. Record with love.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Download</a><p class="platform" data-text="platform">Windows 10 and 11, 107 MB, version 2.10. No account, no ads, no watermark.</p></div>
+    <nav class="related" aria-label="See also">
+      <h2>See also</h2>
+      <ul>
+        <li><a href="../show-keystrokes/">Show keystrokes and clicks in a screen recording on Windows</a></li>
+        <li><a href="../free-screen-recorder-no-watermark/">Free screen recorder for Windows 11 with no watermark</a></li>
+        <li><a href="../captura-alternative/">Captura alternative for Windows with keystrokes and clicks</a></li>
+        <li><a href="../obs-alternative/">Simple OBS alternative for short screen recordings</a></li>
+        <li><a href="../loom-alternative/">Free Loom alternative for Windows, no account needed</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-top"><a href="../privacy.html?lang=en" data-text="privacy">Privacy policy</a><span class="copyright">© 2026 Rostislav Beklemyshev</span></div>
+    <p class="license"><span data-text="ffmpeg">Powered by FFmpeg under the </span><a href="https://ffmpeg.org/legal.html" data-text="license">GPL v3 license</a>.</p>
+  </footer>
+</body>
+</html>

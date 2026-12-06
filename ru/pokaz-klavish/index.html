@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <script>try { const t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("rostislove-theme"); if (t === "porcelain") document.documentElement.dataset.theme = "porcelain"; } catch (e) {}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131319">
+  <meta name="description" content="Как записать экран Windows 10 и 11, чтобы в ролике были видны нажатые клавиши, клики и прокрутка. Бесплатно и без водяного знака.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rostislove Recorder">
+  <meta property="og:url" content="https://rostislove.app/ru/pokaz-klavish/">
+  <meta property="og:title" content="Запись экрана с показом нажатых клавиш и кликов">
+  <meta property="og:description" content="Как записать экран Windows 10 и 11, чтобы в ролике были видны нажатые клавиши, клики и прокрутка. Бесплатно и без водяного знака.">
+  <meta property="og:image" content="https://rostislove.app/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rostislove.app/ru/pokaz-klavish/">
+  <link rel="alternate" hreflang="en" href="https://rostislove.app/show-keystrokes/">
+  <link rel="alternate" hreflang="ru" href="https://rostislove.app/ru/pokaz-klavish/">
+  <link rel="alternate" hreflang="x-default" href="https://rostislove.app/show-keystrokes/">
+  <title>Запись экрана с показом нажатых клавиш и кликов | Rostislove Recorder</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../../images/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Можно ли показать клавиши стандартными средствами Windows?","acceptedAnswer":{"@type":"Answer","text":"Нет. Ножницы и Xbox Game Bar пишут экран без клавиш и кликов. Нужна программа записи, которая рисует их сама, или подсказка клавиш поверх экрана рядом с программой записи."}},{"@type":"Question","name":"Это не кейлоггер?","acceptedAnswer":{"@type":"Answer","text":"Клавиатуру программа читает, иначе нечего было бы рисовать. Но нажатия попадают только в ролик, который вы сейчас пишете. Они не сохраняются и не отправляются, аналитики в программе нет."}},{"@type":"Question","name":"Попадут ли в ролик пароли?","acceptedAnswer":{"@type":"Answer","text":"Из стандартных полей пароля Windows нет. В браузере поля пароля свои, поэтому перед вводом пароля поставьте паузу. Нажатое на паузе в ролик не попадает."}},{"@type":"Question","name":"Видны ли Ctrl, Shift, Alt и Win?","acceptedAnswer":{"@type":"Answer","text":"Да, и по отдельности, и в сочетаниях вроде Ctrl+Shift+Esc."}},{"@type":"Question","name":"Можно ли передвинуть таблички или сделать их меньше?","acceptedAnswer":{"@type":"Answer","text":"Да. Место, строка или столбик, размер и прозрачность настраиваются."}},{"@type":"Question","name":"Получится ли гифка с клавишами?","acceptedAnswer":{"@type":"Answer","text":"Да. После записи нажмите GIF в карточке. Таблички уже внутри ролика, значит, и в гифке они будут."}},{"@type":"Question","name":"Показывает ли программа кнопки геймпада?","acceptedAnswer":{"@type":"Answer","text":"Нет. Для геймпада есть OBS с плагином input-overlay."}},{"@type":"Question","name":"Сколько это стоит?","acceptedAnswer":{"@type":"Answer","text":"Нисколько. Ни водяного знака, ни аккаунта, ни рекламы, ни лимита времени."}}]}</script>
+</head>
+<body data-page="article">
+  <a class="skip" href="#main" data-text="skip">К содержимому</a>
+  <header class="header wrap">
+    <a class="brand" href="../" aria-label="Rostislove Recorder">
+      <img src="../../images/mark.png" width="44" height="44" alt="">
+      <span class="wordmark small" aria-hidden="true"><span class="name"><span>Rost</span><span class="is">is</span><span>love</span></span><span class="recorder">RECORDER</span></span>
+    </a>
+    <div class="controls">
+    <nav class="languages themes" aria-label="Оформление" data-label="theme">
+      <button type="button" data-theme-choice="dark" data-label="themeDark" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A6 6 0 0 1 6.4 2.5a6 6 0 1 0 7.1 7.1z"/></svg><span data-text="themeDark">Тёмная</span></button>
+      <button type="button" data-theme-choice="porcelain" data-label="themePorcelain" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg><span data-text="themePorcelain">Фарфор</span></button>
+    </nav>
+    <nav class="languages" aria-label="Язык" data-label="language">
+      <button type="button" lang="ru" data-language="ru" aria-pressed="true">RU</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="false">EN</button>
+    </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap article">
+<h1>Как показать нажатые клавиши на видео с экрана</h1>
+<p class="lead">Ножницы и Xbox Game Bar в Windows записывают экран, но нажатые клавиши не показывают. Проще всего взять программу записи, которая сама рисует клавиши и клики прямо в ролике, например бесплатную Rostislove Recorder для Windows 10 и 11. Если вы уже пишете в OBS, то же самое делает плагин input-overlay, а Carnac и Keyviz показывают клавиши поверх экрана рядом с любой программой записи.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Скачать</a><p class="platform" data-text="platform">Windows 10 и 11, 107 МБ, версия 2.10. Без аккаунта, рекламы и водяного знака.</p></div>
+<figure><img src="../../images/scene-ru.png" width="930" height="795" alt="Рамка записи с нажатыми клавишами, силуэт в кружке камеры и панель управления"></figure>
+<p>Знакомая картина. В уроке открывается меню, а каким сочетанием, не видно, и зритель ставит видео на паузу и гадает. Когда клавиши видны, вопросов меньше и у зрителя, и у коллеги, которому вы отправили ролик в чат.</p>
+<h2>Как записать экран с клавишами</h2>
+<ol>
+<li>Скачайте Rostislove Recorder с <a href="../">rostislove.app</a> или поставьте из Microsoft Store. Нужна 64-битная Windows 10 или 11. У установщика с сайта нет платной подписи, поэтому Windows покажет синее окно SmartScreen. Нажмите "Подробнее", потом "Выполнить в любом случае". Из Store программа ставится без этого окна.</li>
+<li>Нажмите Ctrl+Alt+R и выделите область. Можно взять и весь экран или одно окно.</li>
+<li>Включите показ клавиш кнопкой с клавиатурой на панели. Пока вы её не нажали, показ выключен, так что клавиши не попадут в ролик случайно.</li>
+<li>Выберите, где будут таблички и как встанут, строкой или столбиком. Размер и прозрачность настраиваются, чтобы таблички не закрывали работу.</li>
+<li>Начните запись кнопкой на панели или ещё раз Ctrl+Alt+R. Пройдёт отсчёт, и запись пойдёт.</li>
+<li>Работайте как обычно. Клавиши, кнопки мыши и прокрутка появляются табличками прямо в ролике. Shift, Ctrl, Alt и Win тоже видны, и по одной, и в сочетаниях вроде Ctrl+Shift+T.</li>
+<li>Остановите запись сочетанием Ctrl+Alt+R. Ролик сразу окажется в буфере обмена, и Ctrl+V положит его в чат.</li>
+<li>Лишнее в начале и в конце обрежьте прямо в карточке, которая откроется после записи. Гифка делается там же одной кнопкой.</li>
+</ol>
+<p>Таблички вшиты в сам ролик, монтировать ничего не нужно. Сохранить можно в MP4, MKV, MOV, WebM или GIF.</p>
+<h2>Голос, камера и пауза</h2>
+<p>Если объясняете голосом, включите микрофон. В нём работает шумоподавление, а звук компьютера пишется рядом, и громкость у каждого своя. Камеру можно поставить поверх записи кружком, квадратом или широким кадром, передвинуть и растянуть. Нужно перевести дух, ставьте паузу. На паузе можно поправить рамку записи и кружок камеры, а клавиши, нажатые на паузе, в ролик не попадут.</p>
+<h2>Куда деваются нажатия</h2>
+<p>Чтобы нарисовать клавишу, программа должна её услышать, поэтому вопрос про кейлоггер честный. В Rostislove Recorder нажатия попадают только в ролик, который вы пишете. В файл они не записываются и никуда не отправляются.</p>
+<p>Буквы в стандартных полях пароля Windows не показываются. У браузеров свои поля пароля, поэтому перед вводом пароля в браузере поставьте запись на паузу. Всё, что нажато на паузе, в ролик не идёт.</p>
+<p>Аналитики в программе нет. Копия с сайта раз в полдня спрашивает у <a href="../">rostislove.app</a> номер новой версии. Копия из Microsoft Store не делает и этого.</p>
+<h2>Чем ещё можно показать клавиши</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Программа</th><th scope="col">Что видно в ролике</th><th scope="col">Пишет видео сама</th><th scope="col">Цена</th></tr></thead>
+<tbody>
+<tr><th scope="row">Rostislove Recorder</th><td>Клавиши, кнопки мыши, прокрутка</td><td>Да</td><td>Бесплатно, код закрыт</td></tr>
+<tr><th scope="row">Ножницы</th><td>Клавиш и кликов нет</td><td>Да, в Windows 11</td><td>Встроены в Windows</td></tr>
+<tr><th scope="row">Xbox Game Bar</th><td>Клавиш и кликов нет</td><td>Да, одну игру или программу</td><td>Встроена в Windows</td></tr>
+<tr><th scope="row">OBS Studio с input-overlay</th><td>Клавиатура, мышь, геймпад</td><td>Да</td><td>Бесплатно, открытый код</td></tr>
+<tr><th scope="row">Carnac</th><td>Клавиши</td><td>Нет, только подсказка поверх экрана</td><td>Бесплатно, открытый код</td></tr>
+<tr><th scope="row">Keyviz</th><td>Клавиши, клики, прокрутка</td><td>Нет, только подсказка поверх экрана</td><td>Бесплатно, открытый код, Pro за 9 долларов</td></tr>
+<tr><th scope="row">ShareX</th><td>Среди его инструментов такого нет</td><td>Да</td><td>Бесплатно, открытый код</td></tr>
+<tr><th scope="row">Captura</th><td>Клавиши и клики</td><td>Да</td><td>Бесплатно, больше не поддерживается</td></tr>
+</tbody>
+</table></div>
+<p>Ножницы и Game Bar уже стоят в Windows, ставить ничего не надо, и это их главный плюс. Ножницы в Windows 11 пишут любую часть экрана по Win+Shift+R, с микрофоном и звуком компьютера. Game Bar включается по Win+Alt+R и пишет одну игру или программу. Поверх рабочего стола и Проводника он не открывается. Клавиш и кликов не показывают ни те, ни другой.</p>
+<p>OBS Studio с плагином input-overlay сильнее всех, если вы уже работаете в OBS. Сам OBS бесплатный, с открытым кодом, есть для Windows, macOS и Linux. Плагин от univrsal добавляет клавиатуру, мышь и геймпад отдельным источником, к нему есть готовые пресеты. Версия 5.1.3 вышла 29 октября 2026 года для 64-битных Windows и Linux, свежим версиям нужен OBS 33 или новее. Для прямых эфиров, геймпада и сцен из многих слоёв OBS подходит лучше нас. Плата за это в настройке. Поставить OBS, поставить плагин, добавить источник и расставить его до первого дубля.</p>
+<p>Carnac, маленькая бесплатная утилита, выводит клавиши поверх экрана. Видео она не пишет, её запускают рядом с любой программой записи. Carnac умеет показывать только сочетания и отбирать клавиши по программам, это удобно, если в ролике много обычного текста. Но проект старый. Последний выпуск 2.3.13 вышел 20 июня 2020 года, для работы нужен .NET Framework 4.5.2.</p>
+<p>Keyviz бесплатный, с открытым кодом, и его развивают. Версия 2.1.2 вышла 24 ноября 2026 года, установщики есть для Windows и macOS. Показывает клавиши, клики и прокрутку, а платная Pro за 9 долларов добавляет стили клавиш и анимацию. Keyviz только рисует поверх экрана, программа записи всё равно нужна. Если для вас важнее всего внешний вид табличек, стилей у Keyviz больше.</p>
+<p>ShareX, бесплатная программа с открытым кодом, сделана в первую очередь для скриншотов. Ещё она пишет видео и гифки и умеет выгружать их на множество сервисов. Показа клавиш среди её инструментов нет, его добавляют через Carnac или Keyviz. Для скриншотов и выгрузки ShareX умеет гораздо больше.</p>
+<p>Captura раньше и была ответом на этот вопрос, бесплатная запись экрана с клавишами и кликами. Последняя стабильная версия 8.0.0 вышла 10 ноября 2018 года, автор пишет, что проект больше не поддерживается. Подробнее на нашей странице о замене Captura.</p>
+<p>И ещё одно честно. У OBS, input-overlay, Carnac, Keyviz, ShareX и Captura открытый код, у Rostislove Recorder закрытый. Если хотите сами прочитать код программы, которая видит ваши нажатия, выбирайте из них.</p>
+<h2>Чего программа пока не умеет</h2>
+<p>Прямых эфиров нет, монтажа с несколькими дорожками тоже. Кнопки геймпада не показываются. Облака и ссылок для команды нет, версии для Mac и Linux тоже. Для геймпада и эфиров берите OBS с input-overlay, на Mac подойдёт Keyviz рядом с программой записи.</p>
+<h2>Вопросы и ответы</h2>
+<h3>Можно ли показать клавиши стандартными средствами Windows?</h3>
+<p>Нет. Ножницы и Xbox Game Bar пишут экран без клавиш и кликов. Нужна программа записи, которая рисует их сама, или подсказка клавиш поверх экрана рядом с программой записи.</p>
+<h3>Это не кейлоггер?</h3>
+<p>Клавиатуру программа читает, иначе нечего было бы рисовать. Но нажатия попадают только в ролик, который вы сейчас пишете. Они не сохраняются и не отправляются, аналитики в программе нет.</p>
+<h3>Попадут ли в ролик пароли?</h3>
+<p>Из стандартных полей пароля Windows нет. В браузере поля пароля свои, поэтому перед вводом пароля поставьте паузу. Нажатое на паузе в ролик не попадает.</p>
+<h3>Видны ли Ctrl, Shift, Alt и Win?</h3>
+<p>Да, и по отдельности, и в сочетаниях вроде Ctrl+Shift+Esc.</p>
+<h3>Можно ли передвинуть таблички или сделать их меньше?</h3>
+<p>Да. Место, строка или столбик, размер и прозрачность настраиваются.</p>
+<h3>Получится ли гифка с клавишами?</h3>
+<p>Да. После записи нажмите GIF в карточке. Таблички уже внутри ролика, значит, и в гифке они будут.</p>
+<h3>Показывает ли программа кнопки геймпада?</h3>
+<p>Нет. Для геймпада есть OBS с плагином input-overlay.</p>
+<h3>Сколько это стоит?</h3>
+<p>Нисколько. Ни водяного знака, ни аккаунта, ни рекламы, ни лимита времени.</p>
+<h2>Кто сделал</h2>
+<p>Ростислав, 3D-художник и AI-продюсер, работал над Atomic Heart и S.T.A.L.K.E.R. 2. Программу он сделал для себя и каждый день записывает экран для своей команды. Rostislove Recorder 2.10 бесплатно скачивается с <a href="../">rostislove.app</a>, есть и в Microsoft Store.</p>
+<p>Пусть ваши ролики смотрят легко, а коллегам больше не приходится переспрашивать, что вы нажали.</p>
+<p class="slogan">Снимайте с любовью</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Скачать</a><p class="platform" data-text="platform">Windows 10 и 11, 107 МБ, версия 2.10. Без аккаунта, рекламы и водяного знака.</p></div>
+    <nav class="related" aria-label="Смотрите также">
+      <h2>Смотрите также</h2>
+      <ul>
+        <li><a href="../../ru/zapis-ekrana-bez-vodyanogo-znaka/">Бесплатная запись экрана без водяного знака для Windows</a></li>
+        <li><a href="../../ru/zamena-captura/">Чем заменить Captura, запись экрана с показом клавиш</a></li>
+        <li><a href="../../ru/zamena-obs/">Простая альтернатива OBS для коротких записей экрана</a></li>
+        <li><a href="../../ru/zamena-loom/">Бесплатная замена Loom для Windows без аккаунта</a></li>
+        <li><a href="../../ru/zamena-sharex/">Замена ShareX для записи видео с экрана в Windows</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-top"><a href="../../privacy.html?lang=ru" data-text="privacy">Политика конфиденциальности</a><span class="copyright">© 2026 Rostislav Beklemyshev</span></div>
+    <p class="license"><span data-text="ffmpeg">Внутри работает FFmpeg по </span><a href="https://ffmpeg.org/legal.html" data-text="license">лицензии GPL v3</a>.</p>
+  </footer>
+</body>
+</html>

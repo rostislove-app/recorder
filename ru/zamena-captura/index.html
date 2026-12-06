@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <script>try { const t = new URLSearchParams(location.search).get("theme") || localStorage.getItem("rostislove-theme"); if (t === "porcelain") document.documentElement.dataset.theme = "porcelain"; } catch (e) {}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131319">
+  <meta name="description" content="Captura больше не поддерживается. Rostislove Recorder бесплатно пишет экран Windows 10 и 11 с клавишами и кликами в ролике, без водяного знака.">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Rostislove Recorder">
+  <meta property="og:url" content="https://rostislove.app/ru/zamena-captura/">
+  <meta property="og:title" content="Чем заменить Captura, запись экрана с показом клавиш">
+  <meta property="og:description" content="Captura больше не поддерживается. Rostislove Recorder бесплатно пишет экран Windows 10 и 11 с клавишами и кликами в ролике, без водяного знака.">
+  <meta property="og:image" content="https://rostislove.app/images/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rostislove.app/ru/zamena-captura/">
+  <link rel="alternate" hreflang="en" href="https://rostislove.app/captura-alternative/">
+  <link rel="alternate" hreflang="ru" href="https://rostislove.app/ru/zamena-captura/">
+  <link rel="alternate" hreflang="x-default" href="https://rostislove.app/captura-alternative/">
+  <title>Чем заменить Captura, запись экрана с показом клавиш | Rostislove Recorder</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../../images/favicon.png">
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../site.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Безопасно ли пользоваться Captura сейчас?","acceptedAnswer":{"@type":"Answer","text":"Автор пишет, что заплаток безопасности больше не будет, и пользоваться программой предлагает на свой риск, особенно на компьютерах с важными данными. Для серьёзной работы он советует взять что-то поддерживаемое."}},{"@type":"Question","name":"Работает ли Captura в Windows 11?","acceptedAnswer":{"@type":"Answer","text":"Автор предупреждает, что на новых версиях Windows она может работать неправильно. Сами мы её не проверяли."}},{"@type":"Question","name":"Где скачать Captura?","acceptedAnswer":{"@type":"Answer","text":"Старые версии лежат на её странице на GitHub. Осторожнее с копиями под другими названиями. Автор писал, что в магазине Windows продавали переименованные версии Captura без его разрешения."}},{"@type":"Question","name":"Есть ли у Captura официальный преемник?","acceptedAnswer":{"@type":"Answer","text":"Captura Web Recorder, она работает в браузере. Пишет экран, камеру и звук, но клавиши показать не может."}},{"@type":"Question","name":"У Rostislove Recorder открытый код, как у Captura?","acceptedAnswer":{"@type":"Answer","text":"Нет, код закрыт. Если это принципиально, берите OBS с input-overlay."}},{"@type":"Question","name":"Сохраняет ли программа в AVI?","acceptedAnswer":{"@type":"Answer","text":"Нет. Программа сохраняет в MP4, MKV, MOV, WebM и GIF."}},{"@type":"Question","name":"Это правда бесплатно?","acceptedAnswer":{"@type":"Answer","text":"Да. Без водяного знака, аккаунта, рекламы и лимита времени."}}]}</script>
+</head>
+<body data-page="article">
+  <a class="skip" href="#main" data-text="skip">К содержимому</a>
+  <header class="header wrap">
+    <a class="brand" href="../" aria-label="Rostislove Recorder">
+      <img src="../../images/mark.png" width="44" height="44" alt="">
+      <span class="wordmark small" aria-hidden="true"><span class="name"><span>Rost</span><span class="is">is</span><span>love</span></span><span class="recorder">RECORDER</span></span>
+    </a>
+    <div class="controls">
+    <nav class="languages themes" aria-label="Оформление" data-label="theme">
+      <button type="button" data-theme-choice="dark" data-label="themeDark" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A6 6 0 0 1 6.4 2.5a6 6 0 1 0 7.1 7.1z"/></svg><span data-text="themeDark">Тёмная</span></button>
+      <button type="button" data-theme-choice="porcelain" data-label="themePorcelain" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><path d="M8 1.2v1.6M8 13.2v1.6M1.2 8h1.6M13.2 8h1.6M3.2 3.2l1.1 1.1M11.7 11.7l1.1 1.1M3.2 12.8l1.1-1.1M11.7 4.3l1.1-1.1"/></svg><span data-text="themePorcelain">Фарфор</span></button>
+    </nav>
+    <nav class="languages" aria-label="Язык" data-label="language">
+      <button type="button" lang="ru" data-language="ru" aria-pressed="true">RU</button>
+      <button type="button" lang="en" data-language="en" aria-pressed="false">EN</button>
+    </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap article">
+<h1>Чем заменить Captura</h1>
+<p class="lead">Captura больше не развивается. Последняя стабильная версия 8.0.0 вышла 10 ноября 2018 года, последняя бета в марте 2020-го. Если вы пользовались ею ради нажатых клавиш и кликов в записи, то же самое бесплатно и без водяного знака делает Rostislove Recorder для Windows 10 и 11. Если нужен именно открытый код, ближе всего OBS Studio с плагином input-overlay.</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Скачать</a><p class="platform" data-text="platform">Windows 10 и 11, 107 МБ, версия 2.10. Без аккаунта, рекламы и водяного знака.</p></div>
+<figure><img src="../../images/scene-ru.png" width="930" height="795" alt="Рамка записи с нажатыми клавишами, силуэт в кружке камеры и панель управления"></figure>
+<h2>Что случилось с Captura</h2>
+<p>Captura написал Мэтью Сачин. Это бесплатная программа записи экрана для Windows с открытым кодом под лицензией MIT. Она пишет экран, окно или область, сводит микрофон со звуком колонок, добавляет веб-камеру и показывает клики и нажатые клавиши. Сохраняет в AVI, GIF и MP4, умеет делать скриншоты. Поиск до сих пор советует её тем, кто хочет показать клавиши в ролике.</p>
+<p>Вот что сейчас написано на странице проекта на GitHub и в записях самого автора.</p>
+<ul>
+<li>Последняя стабильная версия 8.0.0 вышла 10 ноября 2018 года. Ветка 9.0 так и осталась в бетах, последняя из них, 9.0.0-beta4, вышла 26 марта 2020 года.</li>
+<li>В апреле 2023 года автор написал, что разработка остановилась примерно в 2019-м. Проект он вёл один и выгорел. Вдобавок в магазине Windows продавали переименованные копии Captura без указания лицензии.</li>
+<li>Исправлений ошибок, новых функций и заплаток безопасности не будет. Автор предупреждает, что на новых версиях Windows Captura может работать неправильно, и пользоваться ей предлагает на свой риск, особенно на компьютерах с важными данными.</li>
+<li>В README, обновлённом в апреле 2026 года, сказано, что репозиторий больше не поддерживается. В архив его не перевели, старые версии по-прежнему можно скачать, но последние изменения в нём это автоматические обновления библиотек, а не новые выпуски.</li>
+<li>В преемники автор называет Captura Web Recorder, запись экрана прямо в браузере. Она пишет экран, камеру, микрофон и звук системы в WebM или MP4, но клавиши не показывает. Вкладка браузера просто не видит нажатий за своими пределами. Автор и сам пишет, что для показа клавиш обычные программы для Windows пока удобнее.</li>
+<li>Кроме веб-версии он советует OBS Studio, ShareX и ScreenToGif.</li>
+</ul>
+<h2>Что из Captura есть в Rostislove Recorder</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">Чем вы пользовались в Captura</th><th scope="col">Как в Rostislove Recorder</th></tr></thead>
+<tbody>
+<tr><th scope="row">Клавиши в ролике</th><td>Есть, табличками. Выключены, пока не включите, место, строка или столбик, размер и прозрачность настраиваются</td></tr>
+<tr><th scope="row">Клики мыши</th><td>Есть, кнопки мыши и прокрутка</td></tr>
+<tr><th scope="row">Экран, окно, область</th><td>Есть</td></tr>
+<tr><th scope="row">Микрофон и звук колонок вместе</th><td>Есть, громкость у каждого своя, у микрофона шумоподавление</td></tr>
+<tr><th scope="row">Веб-камера</th><td>Есть, кружком, квадратом или широким кадром, двигается и растягивается</td></tr>
+<tr><th scope="row">AVI, GIF, MP4</th><td>MP4, MKV, MOV, WebM и GIF. AVI нет</td></tr>
+<tr><th scope="row">Горячие клавиши</th><td>Есть. Запись Ctrl+Alt+R, микрофон Ctrl+Alt+M, звук компьютера Ctrl+Alt+N, весь звук Ctrl+Alt+B, камера Ctrl+Alt+K</td></tr>
+<tr><th scope="row">Открытый код, MIT</th><td>Нет, код закрыт</td></tr>
+<tr><th scope="row">Много языков интерфейса</th><td>Английский и русский</td></tr>
+</tbody>
+</table></div>
+<p>Кое-что будет непривычно. После остановки ролик уже лежит в буфере обмена, и Ctrl+V кладёт его в чат. Начало и конец обрезаются прямо в карточке после записи, гифка там же одной кнопкой. Аппаратное кодирование работает на видеокартах NVIDIA, Intel и AMD. Буквы в стандартных полях пароля Windows в табличках не показываются, а клавиши, нажатые на паузе, в ролик не попадают.</p>
+<h2>Как перейти с Captura</h2>
+<ol>
+<li>Скачайте Rostislove Recorder с <a href="../">rostislove.app</a> или поставьте из Microsoft Store. Нужна 64-битная Windows 10 или 11. У установщика с сайта нет платной подписи, и Windows покажет синее окно SmartScreen. Нажмите "Подробнее", потом "Выполнить в любом случае". Из Store программа ставится без этого окна.</li>
+<li>Нажмите Ctrl+Alt+R и выделите область, или выберите весь экран, или окно.</li>
+<li>Включите показ клавиш кнопкой с клавиатурой на панели. Выберите место, строку или столбик, размер и прозрачность.</li>
+<li>Включите микрофон, звук компьютера и камеру, что нужно.</li>
+<li>Начните запись кнопкой на панели или Ctrl+Alt+R. После отсчёта пойдёт запись. На паузе можно поправить рамку и кружок камеры.</li>
+<li>Остановите запись тем же Ctrl+Alt+R, а дальше вставьте ролик в чат, обрежьте или сделайте гифку.</li>
+</ol>
+<h2>Чем ещё можно заменить Captura</h2>
+<p>OBS Studio с плагином input-overlay ближе всех к Captura по духу, у обоих открытый код. OBS бесплатный, работает в Windows, macOS и Linux, а input-overlay показывает клавиатуру, мышь и геймпад. Последняя версия плагина 5.1.3 вышла 29 октября 2026 года для 64-битных Windows и Linux, свежим версиям нужен OBS 33 или новее. Заодно получаете прямые эфиры и сложные сцены. Взамен придётся собрать сцену, источник захвата и подсказку клавиш до записи.</p>
+<p>ShareX тоже бесплатный и с открытым кодом. Делает скриншоты, пишет видео и гифки, выгружает их на множество сервисов. Показа клавиш среди его инструментов нет, для этого рядом запускают Carnac или Keyviz.</p>
+<p>Captura Web Recorder ставить не нужно, она работает в Chrome, Edge или Firefox на компьютере. Клавиши не показывает.</p>
+<p>Carnac и Keyviz только рисуют клавиши поверх экрана, к ним нужна любая программа записи. Последний выпуск Carnac, 2.3.13, вышел 20 июня 2020 года. Keyviz живой, версия 2.1.2 вышла 24 ноября 2026 года для Windows и macOS, он показывает ещё клики и прокрутку. Платная Pro за 9 долларов добавляет стили и анимацию.</p>
+<p>Ножницы и Xbox Game Bar встроены в Windows и пишут без водяного знака, но клавиш и кликов не показывают.</p>
+<p>Справедливости ради, кое в чём Captura сильнее. У неё открытый код и много языков интерфейса, она делает скриншоты и умеет работать из командной строки. Если вам нужно именно это, лучше подойдут OBS или ShareX.</p>
+<h2>Чего программа пока не умеет</h2>
+<p>Прямых эфиров и монтажа с несколькими дорожками в ней нет. Кнопки геймпада программа не показывает, облака и ссылок для команды нет, версий для Mac и Linux тоже.</p>
+<h2>Вопросы и ответы</h2>
+<h3>Безопасно ли пользоваться Captura сейчас?</h3>
+<p>Автор пишет, что заплаток безопасности больше не будет, и пользоваться программой предлагает на свой риск, особенно на компьютерах с важными данными. Для серьёзной работы он советует взять что-то поддерживаемое.</p>
+<h3>Работает ли Captura в Windows 11?</h3>
+<p>Автор предупреждает, что на новых версиях Windows она может работать неправильно. Сами мы её не проверяли.</p>
+<h3>Где скачать Captura?</h3>
+<p>Старые версии лежат на её странице на GitHub. Осторожнее с копиями под другими названиями. Автор писал, что в магазине Windows продавали переименованные версии Captura без его разрешения.</p>
+<h3>Есть ли у Captura официальный преемник?</h3>
+<p>Captura Web Recorder, она работает в браузере. Пишет экран, камеру и звук, но клавиши показать не может.</p>
+<h3>У Rostislove Recorder открытый код, как у Captura?</h3>
+<p>Нет, код закрыт. Если это принципиально, берите OBS с input-overlay.</p>
+<h3>Сохраняет ли программа в AVI?</h3>
+<p>Нет. Программа сохраняет в MP4, MKV, MOV, WebM и GIF.</p>
+<h3>Это правда бесплатно?</h3>
+<p>Да. Без водяного знака, аккаунта, рекламы и лимита времени.</p>
+<h2>Кто сделал</h2>
+<p>Ростислав, 3D-художник и AI-продюсер, работал над Atomic Heart и S.T.A.L.K.E.R. 2. Программу он сделал для себя и каждый день записывает экран для своей команды. Rostislove Recorder 2.10 бесплатно скачивается с <a href="../">rostislove.app</a>, есть и в Microsoft Store.</p>
+<p>Captura многим помогала объяснять что-то на экране. Надеемся, вашим роликам найдётся новый дом, у нас или где-то ещё.</p>
+<p class="slogan">Снимайте с любовью</p>
+<div class="get"><a class="support-button" href="../#download" data-text="download">Скачать</a><p class="platform" data-text="platform">Windows 10 и 11, 107 МБ, версия 2.10. Без аккаунта, рекламы и водяного знака.</p></div>
+    <nav class="related" aria-label="Смотрите также">
+      <h2>Смотрите также</h2>
+      <ul>
+        <li><a href="../../ru/pokaz-klavish/">Запись экрана с показом нажатых клавиш и кликов</a></li>
+        <li><a href="../../ru/zapis-ekrana-bez-vodyanogo-znaka/">Бесплатная запись экрана без водяного знака для Windows</a></li>
+        <li><a href="../../ru/zamena-obs/">Простая альтернатива OBS для коротких записей экрана</a></li>
+        <li><a href="../../ru/zamena-loom/">Бесплатная замена Loom для Windows без аккаунта</a></li>
+        <li><a href="../../ru/zamena-sharex/">Замена ShareX для записи видео с экрана в Windows</a></li>
+      </ul>
+    </nav>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-top"><a href="../../privacy.html?lang=ru" data-text="privacy">Политика конфиденциальности</a><span class="copyright">© 2026 Rostislav Beklemyshev</span></div>
+    <p class="license"><span data-text="ffmpeg">Внутри работает FFmpeg по </span><a href="https://ffmpeg.org/legal.html" data-text="license">лицензии GPL v3</a>.</p>
+  </footer>
+</body>
+</html>
