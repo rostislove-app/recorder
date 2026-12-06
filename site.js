@@ -63,7 +63,7 @@
       ffmpeg: "Внутри работает FFmpeg по ",
       license: "лицензии GPL v3",
       back: "На главную",
-      scene: "Рамка записи с нажатыми клавишами, силуэт в кружке камеры и панель управления",
+      scene: "Запись окна Blender: нажатые клавиши на табличках, лицо автора в кружке камеры и панель записи",
       description: "Бесплатная запись экрана для Windows 10 и 11. Нажатые клавиши и клики видны прямо в ролике, камера кружком, ролик сразу в буфере. Без водяного знака."
     },
     en: {
@@ -119,7 +119,7 @@
       ffmpeg: "Powered by FFmpeg under the ",
       license: "GPL v3 license",
       back: "Back to home",
-      scene: "Recording frame with pressed keys, camera silhouette and controls",
+      scene: "Recording a Blender window: pressed keys on labels, the author's face in the camera circle and the recording panel",
       description: "Free screen recorder for Windows 10 and 11. Keys and clicks show right in the video, camera in a circle, clip copied on stop. No watermark, no account."
     }
   };
