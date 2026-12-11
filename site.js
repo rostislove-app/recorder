@@ -31,6 +31,10 @@
       a1: "Да. Всё, что есть в программе, бесплатно, без водяного знака, аккаунта и лимита времени. Сумма на странице загрузки это добровольная поддержка, за неё ничего не открывается.",
       q2: "Почему Windows показывает синее окно?",
       a2: 'Его видит каждая новая программа без платной подписи. Нажмите "Подробнее", затем "Выполнить в любом случае". Не хотите этого окна, ставьте из Microsoft Store. Там программу проверил Microsoft, и она обновляется сама.',
+      qSafe: "Код закрыт. Как понять, что программа безопасна?",
+      aSafe: "Верить мне на слово не нужно. Установщик с сайта проверен на VirusTotal десятками антивирусов, ",
+      aSafeLink: "вот отчёт по текущей версии",
+      aSafeEnd: ". Копию в Microsoft Store перед публикацией проверил ещё и Microsoft.",
       q3: "Зачем, если есть OBS?",
       a3: "Для эфиров и длинных уроков со сценами OBS сильнее. Здесь задача короче. Ctrl+Alt+R, обвели область, рассказали, стоп, Ctrl+V. Клавиши без плагина, камера без сцены.",
       q4: "Что программа делает с нажатыми клавишами?",
@@ -87,6 +91,10 @@
       a1: "Yes. Everything in the app is free, with no watermark, no account and no time limit. The amount on the download page is optional support, and it doesn't unlock anything.",
       q2: "Why does Windows show a blue window?",
       a2: 'Windows shows it for every new app without a paid signature. Click "More info", then "Run anyway". If you\'d rather not see it, install from the Microsoft Store, where Microsoft has checked the app and it updates itself.',
+      qSafe: "The code is closed. How do I know it's safe?",
+      aSafe: "You don't have to take my word for it. The installer from this site has been checked on VirusTotal by dozens of antivirus engines, ",
+      aSafeLink: "here is the report for the current version",
+      aSafeEnd: ". The Microsoft Store copy was also checked by Microsoft before it was published.",
       q3: "Why not just use OBS?",
       a3: "OBS is better for streams and long tutorials with scenes. This is for shorter jobs. Ctrl+Alt+R, drag a box, talk, stop, Ctrl+V. Keys without a plugin, camera without a scene.",
       q4: "What does it do with the keys I press?",
@@ -144,8 +152,12 @@
   let configuration = {};
   // The version in the line under the download button comes from version.json, the file the app checks for updates,
   // so the page never names an old one; 2.10 until it has loaded.
+  // Its sha256 is the hash of that installer, and the VirusTotal link in the questions is built from it,
+  // so each release needs the new hash there and the new file uploaded to VirusTotal.
   let siteVersion = "2.10";
   fetch(new URL("version.json", root), { cache: "no-store" }).then(r => r.json()).then(j => {
+    const report = document.getElementById("virustotal");
+    if (report && /^[0-9a-f]{64}$/i.test(j.sha256 || "")) report.href = `https://www.virustotal.com/gui/file/${j.sha256.toLowerCase()}`;
     const parts = String(j.version || "").split(".");
     if (parts.length >= 2) { siteVersion = parts[2] && parts[2] !== "0" ? parts.slice(0, 3).join(".") : parts.slice(0, 2).join("."); if (language) setLanguage(language); }
   }).catch(() => {});
